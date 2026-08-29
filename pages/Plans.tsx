@@ -46,9 +46,9 @@ const Plans: React.FC = () => {
       className="pt-4 md:pt-8 pb-12 md:pb-24 px-6 relative"
     >
       <SEO 
-        title="Planes de Activación, Agentes Digitales y Servicios de Automatización"
-        description="Conoce nuestro método de implementación en 30 días: activamos agentes digitales con IA, automatización de procesos y acompañamiento continuo por consultores de crecimiento."
-        keywords="planes activación IA, servicio de agencia digital, agentes digitales, servicios automatización, consultoría IA empresas, implementación 30 días, SKIRION"
+        title={t('seo.plans_title')}
+        description={t('seo.plans_description')}
+        keywords={t('seo.plans_keywords')}
         path="/planes"
         schema={{
           "@context": "https://schema.org",
@@ -64,21 +64,23 @@ const Plans: React.FC = () => {
       />
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-10 md:mb-16 relative z-10">
-          <motion.h1 
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mb-4 md:mb-6 uppercase tracking-tight leading-[1.1] text-white relative inline-block break-words max-w-4xl mx-auto text-center"
-          >
+          <div className="relative inline-block max-w-4xl mx-auto text-center">
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[140%] opacity-[0.06] pointer-events-none">
               <img 
-                src="/logo.png" 
+                src="/logok.png" 
                 alt="" 
                 className="w-full h-full object-contain"
                 referrerPolicy="no-referrer"
               />
             </div>
-            <span className="relative z-10">{t('plans_page.title')}</span>
-          </motion.h1>
+            <motion.h1 
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mb-4 md:mb-6 uppercase tracking-tight leading-[1.1] text-white relative z-10 break-words"
+            >
+              {t('plans_page.title')}
+            </motion.h1>
+          </div>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -100,7 +102,7 @@ const Plans: React.FC = () => {
         <div className="mb-12 md:mb-20 relative z-10 text-center relative inline-block w-full">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[150%] opacity-[0.04] pointer-events-none">
             <img 
-              src="/logo.png" 
+              src="/logok.png" 
               alt="" 
               className="w-full h-full object-contain"
               referrerPolicy="no-referrer"

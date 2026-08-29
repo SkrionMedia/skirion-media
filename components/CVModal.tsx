@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { X, Briefcase, Upload, FileText, CheckCircle2, Loader2, Send } from 'lucide-react';
-import { submitToFormspree } from '../src/services/formService';
+import { submitToFormspree, fileToBase64 } from '../src/services/formService';
 
 interface CVModalProps {
   isOpen: boolean;
@@ -21,12 +21,13 @@ const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+  const [uploadedFileName, setUploadedFileName] = useState('');
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     if (e.target.files && e.target.files[0]) {
       const selectedFile = e.target.files[0];
-      if (selectedFile.size > 10 * 1024 * 1024) {
-        setErrorMsg(t('cv_modal.error_too_large', 'El archivo es demasiado grande. El límite es 10MB.'));
+      if (selectedFile.size > 15 * 1024 * 1024) {
+        setErrorMsg(t('cv_modal.error_too_large', 'El archivo es demasiado grande. El límite es 15MB.'));
         return;
       }
       setErrorMsg('');
@@ -38,8 +39,8 @@ const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
     e.preventDefault();
     if (e.dataTransfer.files && e.dataTransfer.files[0]) {
       const selectedFile = e.dataTransfer.files[0];
-      if (selectedFile.size > 10 * 1024 * 1024) {
-        setErrorMsg(t('cv_modal.error_too_large', 'El archivo es demasiado grande. El límite es 10MB.'));
+      if (selectedFile.size > 15 * 1024 * 1024) {
+        setErrorMsg(t('cv_modal.error_too_large', 'El archivo es demasiado grande. El límite es 15MB.'));
         return;
       }
       setErrorMsg('');
@@ -58,23 +59,29 @@ const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
     setErrorMsg('');
 
     try {
-      const fd = new FormData();
-      fd.append('_subject', `CV - ${formData.name}`);
-      fd.append('_replyto', formData.email);
-      fd.append('name', formData.name);
-      fd.append('email', formData.email);
-      fd.append('phone', formData.phone || 'No especificado');
-      fd.append('message', formData.message || 'Sin mensaje adicional');
-      
+      const payload: Record<string, any> = {
+        _subject: `[CV RECIBIDO] Candidatura de ${formData.name}`,
+        _replyto: formData.email,
+        _to: 'info@skirionmedia.com',
+        name: formData.name,
+        email: formData.email,
+        phone: formData.phone || 'No especificado',
+        message: formData.message || 'Sin mensaje adicional',
+        file: file,
+        fileName: file ? file.name : 'Ningún archivo adjuntado',
+        fileSize: file ? `${(file.size / 1024).toFixed(1)} KB` : '',
+        source: 'CV / Treballa amb nosaltres Modal'
+      };
+
       if (file) {
-        fd.append('attachment', file);
+        setUploadedFileName(file.name);
       }
 
-      await submitToFormspree(fd);
+      await submitToFormspree(payload);
       setIsSuccess(true);
     } catch (err: any) {
-      console.error(err);
-      setErrorMsg(t('cv_modal.error_generic', 'Ocurrió un error al enviar el formulario. También puedes enviar tu CV directamente a info@skirionmedia.com'));
+      console.error('Submission error:', err);
+      setErrorMsg(err.message || t('cv_modal.error_submit', 'S\'ha produït un error en enviar el formulari. Pots enviar el teu CV directament a info@skirionmedia.com'));
     } finally {
       setIsSubmitting(false);
     }
@@ -85,6 +92,7 @@ const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
     setFile(null);
     setIsSuccess(false);
     setErrorMsg('');
+    setUploadedFileName('');
   };
 
   const handleClose = () => {
@@ -123,8 +131,14 @@ const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
                   {t('cv_modal.success_title', '¡CV Recibido con Éxito!')}
                 </h3>
                 <p className="text-gray-300 text-sm leading-relaxed max-w-md mx-auto">
-                  {t('cv_modal.success_desc', 'Hemos enviado tu candidatura con el asunto CV directamente a nuestro equipo.')}
+                  {t('cv_modal.success_desc', 'Hemos recibido tu candidatura correctamente en nuestro equipo en info@skirionmedia.com.')}
                 </p>
+                {uploadedFileName && (
+                  <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-brand-primary font-mono mt-1">
+                    <FileText size={14} />
+                    <span className="truncate max-w-xs">{uploadedFileName}</span>
+                  </div>
+                )}
                 <p className="text-gray-400 text-xs pt-2">
                   {t('cv_modal.success_note', 'Si tu perfil encaja con las vacantes actuales o futuras, nos pondremos en contacto contigo lo antes posible.')}
                 </p>
@@ -147,7 +161,7 @@ const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
                   {t('footer.careers.button', 'DÉJANOS TU CV')}
                 </h3>
                 <p className="text-gray-400 text-xs sm:text-sm leading-relaxed">
-                  {t('cv_modal.instructions', 'Adjunta tu currículum en PDF o Word. Se enviará directamente a nuestro correo info@skirionmedia.com con el asunto CV.')}
+                  {t('cv_modal.instructions', 'Adjunta tu currículum en PDF o Word. Se enviará directamente a nuestro equipo con el asunto CV.')}
                 </p>
               </div>
 
@@ -239,7 +253,7 @@ const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
                           {t('cv_modal.upload_hint', 'Haz clic para seleccionar tu CV o arrastra el archivo aquí')}
                         </p>
                         <p className="text-[10px] text-gray-500 font-mono">
-                          {t('cv_modal.upload_formats', 'Formatos aceptados: PDF, Word (Máx 10MB)')}
+                          {t('cv_modal.upload_formats', 'Formatos aceptados: PDF, Word (Máx 15MB)')}
                         </p>
                       </div>
                     )}
@@ -304,3 +318,4 @@ const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
 };
 
 export default CVModal;
+

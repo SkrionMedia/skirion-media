@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 import SEO from '../components/SEO';
-import { Search, Zap, Video, CheckCircle2, ArrowRight, BarChart3, Activity, Layout, Box } from 'lucide-react';
+import { Bot, Zap, Globe, Video, CheckCircle2, ArrowRight, Box, MessageSquare, Mail } from 'lucide-react';
 
 const Services: React.FC = () => {
   const { t } = useTranslation();
@@ -13,26 +13,26 @@ const Services: React.FC = () => {
   const servicesSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Servicio de Agencia Digital, Agentes Digitales y Automatización de Procesos - SKIRION",
-    "description": "Servicios integrales de agencia digital con IA: agentes digitales de voz y texto 24/7, automatización de procesos y CRM, diseño web de alta conversión y optimización GEO.",
+    "name": "Servicios de Agentes Digitales, Automatización de Procesos y Ecosistema Web con IA - SKIRION",
+    "description": "Servicios integrales de agencia digital con IA: agentes digitales autónomos de voz y texto 24/7, automatización de procesos y CRM, diseño web de alta conversión con optimización GEO y auditoría de eficiencia.",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Servicios de Automatización de Procesos y CRM",
-        "description": "Automatización integral de flujos de trabajo comerciales, eliminación de tareas repetitivas y conexión bidireccional de CRM con IA."
+        "name": "Agentes Digitales Autónomos de Voz y Texto (24/7)",
+        "description": "Atención al cliente instantánea multicanal (WhatsApp, web, teléfono), filtrado y calificación de leads y gestión de citas 24/7 con agentes inteligentes."
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Agentes Digitales Autónomos de Voz y Texto (24/7)",
-        "description": "Atención al cliente instantánea, filtrado y calificación de leads y gestión de citas 24/7 con agentes inteligentes."
+        "name": "Automatización de Procesos y Sistemas",
+        "description": "Automatización integral de flujos de trabajo operativos, sincronización bidireccional de CRM/ERP, gestión documental y eliminación de tareas manuales repetitivas."
       },
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Webs de Alta Conversión & Optimización GEO (AI Visibility)",
-        "description": "Ingeniería web y optimización semántica para que motores de IA generativos como ChatGPT, Claude, Perplexity y Gemini recomienden tu empresa."
+        "name": "Diseño Web de Alta Conversión, GEO (AI Visibility) & Auditoría de Eficiencia",
+        "description": "Ingeniería web de alta conversión, optimización semántica para motores de IA generativos (ChatGPT, Claude, Perplexity, Gemini) y auditoría para erradicar fugas de clientes."
       },
       {
         "@type": "ListItem",
@@ -43,80 +43,99 @@ const Services: React.FC = () => {
       {
         "@type": "ListItem",
         "position": 5,
-        "name": "Motor de Contenidos Masivos con IA",
-        "description": "Sistemas automatizados de producción masiva de contenido audiovisual para capturar atención en redes sociales."
+        "name": "Motor de Creación de Contenido con IA",
+        "description": "Sistemas automatizados de producción masiva de contenido audiovisual de alto impacto para capturar atención en redes sociales."
       }
     ]
   };
   
   const services = [
     {
-      id: "productions3d",
-      title: t('services.items.productions3d.title'),
-      icon: <Box size={32} />,
-      desc: t('services.items.productions3d.desc'),
-      features: t('services.items.productions3d.features', { returnObjects: true }) as string[],
-      color: "brand-primary",
-      cta: t('services.items.productions3d.cta')
-    },
-    {
-      id: "web",
-      title: t('services.items.web.title'),
-      icon: <Layout size={32} />,
-      desc: t('services.items.web.desc'),
-      features: t('services.items.web.features', { returnObjects: true }) as string[],
-      color: "brand-primary",
-      cta: t('services.items.web.cta')
-    },
-    {
-      id: "geo",
-      title: t('services.items.geo.title', 'GEO / AI Visibility'),
-      icon: <Search size={32} />,
-      desc: t('services.items.geo.desc', 'Optimitzem la teva semàntica, dades estructurades Schema i referències Markdown perquè les IA generatives com ChatGPT, Claude o Perplexity et recomanin com a referent.'),
-      features: t('services.items.geo.features', { returnObjects: true }) as string[] || [
-        "Auditoria GEO i anàlisi de mencions en IA",
-        "Optimització semàntica per a motors de cerca generatius",
-        "Implementació de llms.txt i dades Schema",
-        "FAQ adaptades per a LLMs"
+      id: "agents",
+      title: t('services.items.agents.title', 'Agentes Digitales Autónomos (Voz y Texto 24/7)'),
+      icon: <Bot size={32} />,
+      desc: t('services.items.agents.desc', 'Implementamos agentes de inteligencia artificial que atienden a tus clientes por WhatsApp, teléfono y web sin descanso. Filtran y califican leads en tiempo real, gestionan citas y agendas, y cierran ventas sin tiempos de espera ni pérdidas de oportunidades.'),
+      features: t('services.items.agents.features', { returnObjects: true }) as string[] || [
+        "Atención multicanal 24/7 (WhatsApp, Web y Voz telefónica)",
+        "Filtrado y calificación láser de clientes potenciales",
+        "Agendamiento y sincronización de calendarios en tiempo real",
+        "Respuestas precisas entrenadas con el conocimiento de tu negocio",
+        "Escalabilidad total sin necesidad de ampliar plantilla"
       ],
       color: "brand-primary",
-      cta: t('services.items.geo.cta', 'Optimitzar per a IA')
-    },
-    {
-      id: "audit",
-      title: t('services.items.audit.title'),
-      icon: <BarChart3 size={32} />,
-      desc: t('services.items.audit.desc'),
-      features: t('services.items.audit.features', { returnObjects: true }) as string[],
-      color: "brand-primary",
-      cta: t('services.items.audit.cta')
+      cta: t('services.items.agents.cta', 'Explorar Agentes Digitales'),
+      targetRoute: "/agentes-digitales"
     },
     {
       id: "automation",
-      title: t('services.items.automation.title'),
+      title: t('services.items.automation.title', 'Automatización de Procesos y Sistemas'),
       icon: <Zap size={32} />,
-      desc: t('services.items.automation.desc'),
-      features: t('services.items.automation.features', { returnObjects: true }) as string[],
+      desc: t('services.items.automation.desc', 'Conectamos y sincronizamos tu CRM, ERP, bases de datos y plataformas operativas para eliminar tareas manuales repetitivas. Creamos arquitecturas fiables donde la información fluye entre departamentos de forma automática, reduciendo costes y errores a cero.'),
+      features: t('services.items.automation.features', { returnObjects: true }) as string[] || [
+        "Sincronización bidireccional CRM, ERP y bases de datos",
+        "Workflows operativos y gestión documental inteligente",
+        "Facturación, cobros y alertas internas en tiempo real",
+        "Eliminación del 80% del trabajo administrativo repetitivo",
+        "Informes y cuadros de mando de eficiencia automáticos"
+      ],
       color: "brand-secondary",
-      cta: t('services.items.automation.cta')
+      cta: t('services.items.automation.cta', 'Automatizar mi negocio'),
+      targetRoute: "/contacto"
+    },
+    {
+      id: "web_geo_audit",
+      title: t('services.items.web_geo_audit.title', 'Diseño Web de Alta Conversión, GEO & Auditoría'),
+      icon: <Globe size={32} />,
+      desc: t('services.items.web_geo_audit.desc', 'Ofrecemos el paquete integral para construir tu infraestructura digital: diseñamos webs rápidas y persuasivas, las optimizamos para motores de búsqueda generativos (GEO: ChatGPT, Claude, Perplexity y Gemini) y realizamos una auditoría de eficiencia para erradicar cualquier fuga de dinero y tiempo.'),
+      features: t('services.items.web_geo_audit.features', { returnObjects: true }) as string[] || [
+        "Diseño y desarrollo web de alta velocidad y conversión",
+        "Optimización semántica GEO (estándares llms.txt y Schema)",
+        "Posicionamiento como referente recomendado por IAs generativas",
+        "Auditoría de eficiencia y detección de cuellos de botella",
+        "Arquitectura de contenidos por vertical y FAQ inteligentes",
+        "Seguimiento continuo de visibilidad y menciones en IA"
+      ],
+      color: "brand-primary",
+      cta: t('services.items.web_geo_audit.cta', 'Solicitar web y auditoría'),
+      targetRoute: "/contacto"
+    },
+    {
+      id: "productions3d",
+      title: t('services.items.productions3d.title', 'Producciones en 3D y Gemelos Digitales'),
+      icon: <Box size={32} />,
+      desc: t('services.items.productions3d.desc', 'Digitalizamos tus productos y espacios con tecnología 3D de última generación. Creamos showrooms digitales, recorridos virtuales (Matterport) y gemelos digitales interactivos para que tus clientes puedan explorar y comprar 24/7 de forma 100% interactiva.'),
+      features: t('services.items.productions3d.features', { returnObjects: true }) as string[] || [
+        "Recorridos virtuales Matterport de alta precisión",
+        "Digitalización y modelado 3D de productos",
+        "Showrooms interactivos 24/7 abierto al mundo entero",
+        "Integración web y móvil de alta conversión"
+      ],
+      color: "brand-primary",
+      cta: t('services.items.productions3d.cta', 'Quiero digitalizar mi espacio en 3D'),
+      targetRoute: "/contacto"
     },
     {
       id: "content",
-      title: t('services.items.content.title'),
+      title: t('services.items.content.title', 'Motor de Creación de Contenido'),
       icon: <Video size={32} />,
-      desc: t('services.items.content.desc'),
-      features: t('services.items.content.features', { returnObjects: true }) as string[],
+      desc: t('services.items.content.desc', 'Escalamos tu presencia digital con sistemas de producción masiva de contenido audiovisual de alto impacto para redes sociales y plataformas digitales.'),
+      features: t('services.items.content.features', { returnObjects: true }) as string[] || [
+        "Guionización estratégica con IA",
+        "Edición acelerada y adaptación multiformato",
+        "Distribución multicanal programada",
+        "Análisis de rendimiento y conversión de audiencia"
+      ],
       color: "brand-accent",
-      cta: t('services.items.content.cta')
+      cta: t('services.items.content.cta', 'Activar motor de contenidos'),
+      targetRoute: "/contacto"
     }
   ];
 
   const servicePosters: Record<string, string> = {
-    productions3d: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop",
-    web: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop",
-    geo: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop",
-    audit: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop",
+    agents: "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?q=80&w=800&auto=format&fit=crop",
     automation: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800&auto=format&fit=crop",
+    web_geo_audit: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop",
+    productions3d: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop",
     content: "https://images.unsplash.com/photo-1492724441997-5dc865305da7?q=80&w=800&auto=format&fit=crop"
   };
 
@@ -128,9 +147,9 @@ const Services: React.FC = () => {
       className="space-y-0"
     >
       <SEO 
-        title="Serveis d'IA, Webs d'Alta Conversió i GEO"
-        description="Descobreix les nostres solucions: produccions 3D, webs d'alta conversió, visibilitat GEO en IA generatives (ChatGPT, Claude, Perplexity), agents digitals de veu i motor de contingut."
-        keywords="serveis IA, webs alta conversió, optimització GEO, agents de veu, produccions 3D Matterport, automatització CRM, SKIRION"
+        title={t('seo.services_title')}
+        description={t('seo.services_description')}
+        keywords={t('seo.services_keywords')}
         path="/servicios"
         schema={servicesSchema}
       />
@@ -142,21 +161,23 @@ const Services: React.FC = () => {
         
         <div className="max-w-7xl mx-auto relative z-10 text-center">
           <div className="space-y-4 md:space-y-6">
-            <motion.h1 
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mb-4 md:mb-6 uppercase tracking-tight leading-[1.1] text-white relative inline-block break-words max-w-4xl mx-auto text-center px-4"
-            >
+            <div className="relative inline-block max-w-4xl mx-auto text-center px-4">
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[140%] opacity-[0.06] pointer-events-none">
                 <img 
-                  src="/logo.png" 
+                  src="/logok.png" 
                   alt="" 
                   className="w-full h-full object-contain"
                   referrerPolicy="no-referrer"
                 />
               </div>
-              <span className="relative z-10">{t('services.title')}</span>
-            </motion.h1>
+              <motion.h1 
+                initial={{ opacity: 0, scale: 0.95 }}
+                animate={{ opacity: 1, scale: 1 }}
+                className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mb-4 md:mb-6 uppercase tracking-tight leading-[1.1] text-white relative z-10 break-words"
+              >
+                {t('services.title')}
+              </motion.h1>
+            </div>
             <motion.p 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -172,7 +193,7 @@ const Services: React.FC = () => {
       {/* Services List (DARK) */}
       <section className="py-10 md:py-16 px-6">
         <div className="max-w-7xl mx-auto space-y-8 md:space-y-12">
-          {services.map((service, i) => (
+          {services.map((service) => (
             <motion.div 
               key={service.id}
               initial={{ opacity: 0, y: 40 }}
@@ -202,7 +223,7 @@ const Services: React.FC = () => {
                     ))}
                   </div>
                   <button 
-                    onClick={() => navigate('/contacto')}
+                    onClick={() => navigate(service.targetRoute || '/contacto')}
                     className="w-full sm:w-fit px-6 sm:px-8 py-3.5 sm:py-4 bg-brand-primary text-black rounded-full font-black text-xs uppercase tracking-[0.2em] sm:tracking-[0.3em] flex items-center justify-center gap-3 hover:scale-105 transition-all duration-500 shadow-xl shadow-brand-primary/20 cursor-pointer"
                   >
                     <span>{service.cta}</span>
@@ -280,19 +301,23 @@ const Services: React.FC = () => {
             <h3 className="text-2xl sm:text-3xl md:text-4xl font-black text-white uppercase tracking-tight">
               {t('services.contact_price')}
             </h3>
-            <div className="flex flex-col sm:flex-row justify-center gap-4 sm:gap-6">
-              <button 
-                onClick={() => window.location.href = 'mailto:info@skirionmedia.com'}
-                className="w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 bg-white text-black rounded-full font-black text-xs sm:text-sm uppercase tracking-[0.15em] sm:tracking-[0.25em] hover:bg-brand-primary hover:text-white transition-all duration-500 text-center flex items-center justify-center cursor-pointer"
+            <div className="flex flex-col sm:flex-row justify-center gap-3 sm:gap-6 max-w-md mx-auto sm:max-w-none">
+              <a 
+                href="mailto:info@skirionmedia.com"
+                className="w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 bg-white text-black rounded-full font-black text-xs sm:text-sm uppercase tracking-[0.15em] sm:tracking-[0.25em] hover:bg-brand-primary hover:text-white transition-all duration-500 text-center flex items-center justify-center gap-2 cursor-pointer shadow-md"
               >
-                {t('services.cta_email')}
-              </button>
-              <button 
-                onClick={() => window.open('https://wa.me/34644869615', '_blank')}
-                className="w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 bg-[#25D366] text-white rounded-full font-black text-xs sm:text-sm uppercase tracking-[0.15em] sm:tracking-[0.25em] hover:scale-105 transition-all duration-500 text-center flex items-center justify-center cursor-pointer"
+                <Mail size={16} />
+                <span>{t('services.cta_email')}</span>
+              </a>
+              <a 
+                href="https://wa.me/34644869615" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 bg-[#25D366] text-white rounded-full font-black text-xs sm:text-sm uppercase tracking-[0.15em] sm:tracking-[0.25em] hover:scale-105 transition-all duration-500 text-center flex items-center justify-center gap-2 cursor-pointer shadow-md"
               >
-                {t('services.cta_whatsapp')}
-              </button>
+                <MessageSquare size={16} />
+                <span>{t('services.cta_whatsapp')}</span>
+              </a>
             </div>
           </motion.div>
         </div>

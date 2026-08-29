@@ -68,7 +68,8 @@ const SEO: React.FC<SEOProps> = ({
     setMetaTag('name', 'keywords', metaKeywords);
 
     // 4. Canonical Link
-    const fullUrl = `https://skirionmedia.com${path.startsWith('/') ? path : `/${path}`}`;
+    const cleanPath = path ? (path.startsWith('/') ? path : `/${path}`) : '';
+    const fullUrl = `https://skirionmedia.com${cleanPath}`;
     let canonical = document.querySelector('link[rel="canonical"]');
     if (!canonical) {
       canonical = document.createElement('link');
@@ -77,7 +78,24 @@ const SEO: React.FC<SEOProps> = ({
     }
     canonical.setAttribute('href', fullUrl);
 
-    // 5. Open Graph / Social Tags
+    // 5. Language Alternate Links (hreflang) with Mandatory Self-Reference
+    const setHreflangTag = (hreflang: string, href: string) => {
+      let element = document.querySelector(`link[rel="alternate"][hreflang="${hreflang}"]`);
+      if (!element) {
+        element = document.createElement('link');
+        element.setAttribute('rel', 'alternate');
+        element.setAttribute('hreflang', hreflang);
+        document.head.appendChild(element);
+      }
+      element.setAttribute('href', href);
+    };
+
+    setHreflangTag('ca', fullUrl);
+    setHreflangTag('es', fullUrl);
+    setHreflangTag('en', fullUrl);
+    setHreflangTag('x-default', fullUrl);
+
+    // 6. Open Graph / Social Tags
     const localeMap: Record<string, string> = {
       es: 'es_ES',
       ca: 'ca_ES',
@@ -91,13 +109,13 @@ const SEO: React.FC<SEOProps> = ({
     setMetaTag('property', 'og:locale', localeMap[lang] || 'es_ES');
     setMetaTag('property', 'og:site_name', 'SKIRION Media Group');
 
-    // 6. Twitter Card Tags
+    // 7. Twitter Card Tags
     setMetaTag('name', 'twitter:card', 'summary_large_image');
     setMetaTag('name', 'twitter:title', fullTitle);
     setMetaTag('name', 'twitter:description', metaDesc);
     setMetaTag('name', 'twitter:image', image);
 
-    // 7. Structured Data (JSON-LD)
+    // 8. Structured Data (JSON-LD)
     if (schema) {
       const scriptId = 'dynamic-jsonld-schema';
       let script = document.getElementById(scriptId) as HTMLScriptElement | null;

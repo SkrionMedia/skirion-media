@@ -1,34 +1,46 @@
-
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'motion/react';
 import SEO from '../components/SEO';
 import { 
-  MessageSquare, 
-  Phone, 
-  RefreshCw, 
-  UserCircle, 
+  Building2, 
+  Stethoscope, 
+  Hotel, 
+  ArrowRight, 
   CheckCircle2, 
-  ArrowRight,
-  Building2,
-  Stethoscope,
-  ShoppingCart,
-  Factory,
-  Search,
-  LayoutDashboard,
-  Zap,
-  Clock,
-  Sparkles,
-  GraduationCap,
-  Dumbbell,
-  HeartPulse,
-  Hammer,
-  Car,
-  ShieldCheck
+  Sparkles, 
+  TrendingUp, 
+  ShieldCheck, 
+  Layers, 
+  Clock, 
+  HelpCircle,
+  Compass
 } from 'lucide-react';
 import BackgroundGrid from '../components/BackgroundGrid';
-import CTA from '../components/CTA';
+
+interface SectorItem {
+  id: string;
+  tag: string;
+  title: string;
+  path: string;
+  pain: string;
+  solution: string;
+  metrics: string;
+  cta: string;
+}
+
+const sectorImages: Record<string, string> = {
+  hotels: "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1200&auto=format&fit=crop",
+  real_estate: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop",
+  clinics: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1200&auto=format&fit=crop"
+};
+
+const sectorIcons: Record<string, React.ReactNode> = {
+  hotels: <Hotel className="w-6 h-6 text-brand-primary" />,
+  real_estate: <Building2 className="w-6 h-6 text-brand-primary" />,
+  clinics: <Stethoscope className="w-6 h-6 text-brand-primary" />
+};
 
 const Agents: React.FC = () => {
   const { t } = useTranslation();
@@ -38,7 +50,7 @@ const Agents: React.FC = () => {
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.1
+        staggerChildren: 0.12
       }
     }
   };
@@ -48,244 +60,215 @@ const Agents: React.FC = () => {
     visible: {
       opacity: 1,
       y: 0,
-      transition: { duration: 0.6, ease: "easeOut" }
+      transition: { duration: 0.5, ease: "easeOut" }
     }
   };
 
-  const typesIcons: Record<string, React.ReactNode> = {
-    text: <MessageSquare className="w-8 h-8 text-brand-primary" />,
-    voice: <Phone className="w-8 h-8 text-brand-primary" />,
-    followup: <RefreshCw className="w-8 h-8 text-brand-primary" />,
-    avatar: <UserCircle className="w-8 h-8 text-brand-primary" />
-  };
-
-  const sectorIcons: Record<number, React.ReactNode> = {
-    0: <Sparkles className="w-6 h-6 text-brand-primary" />,
-    1: <Stethoscope className="w-6 h-6 text-brand-primary" />,
-    2: <Building2 className="w-6 h-6 text-brand-primary" />,
-    3: <GraduationCap className="w-6 h-6 text-brand-primary" />,
-    4: <Dumbbell className="w-6 h-6 text-brand-primary" />,
-    5: <HeartPulse className="w-6 h-6 text-brand-primary" />,
-    6: <Hammer className="w-6 h-6 text-brand-primary" />,
-    7: <ShieldCheck className="w-6 h-6 text-brand-primary" />,
-    8: <Car className="w-6 h-6 text-brand-primary" />,
-    9: <ShoppingCart className="w-6 h-6 text-brand-primary" />
-  };
-
-  const sectorImages: Record<number, string> = {
-    0: "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?q=80&w=800&auto=format&fit=crop", // Estètica
-    1: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=800&auto=format&fit=crop", // Dentistes
-    2: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=800&auto=format&fit=crop", // Immobiliària
-    3: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=800&auto=format&fit=crop", // Formació
-    4: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop", // Gimnàsos
-    5: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=800&auto=format&fit=crop", // Salut
-    6: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800&auto=format&fit=crop", // Reformes
-    7: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=800&auto=format&fit=crop", // Assegurances
-    8: "https://images.unsplash.com/photo-1562426509-5044a121aa49?q=80&w=800&auto=format&fit=crop", // Automoció
-    9: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=800&auto=format&fit=crop"  // Ecommerce
-  };
-
-  const processIcons: Record<number, React.ReactNode> = {
-    0: <Search className="w-6 h-6" />,
-    1: <LayoutDashboard className="w-6 h-6" />,
-    2: <Zap className="w-6 h-6" />,
-    3: <Clock className="w-6 h-6" />
-  };
-
-  const agentVideos: Record<string, string> = {
-    text: "https://assets.mixkit.co/videos/preview/mixkit-digital-animation-of-a-circuit-board-1662-large.mp4",
-    voice: "https://assets.mixkit.co/videos/preview/mixkit-man-working-on-his-laptop-at-night-40340-large.mp4",
-    followup: "https://assets.mixkit.co/videos/preview/mixkit-digital-connection-lines-and-dots-background-27351-large.mp4",
-    avatar: "https://assets.mixkit.co/videos/preview/mixkit-digital-animation-of-a-circuit-board-1662-large.mp4"
-  };
-
-  const agentPosters: Record<string, string> = {
-    text: "https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=800&auto=format&fit=crop",
-    voice: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=800&auto=format&fit=crop",
-    followup: "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=800&auto=format&fit=crop",
-    avatar: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=800&auto=format&fit=crop"
-  };
+  const rawSectors = t('agents_page.sectors_section.items', { returnObjects: true });
+  const sectors: SectorItem[] = Array.isArray(rawSectors) ? rawSectors : [];
 
   return (
-    <div className="relative text-white pt-4 pb-8 md:pt-8 md:pb-12">
+    <div className="relative text-white pt-4 pb-12 md:pt-8 md:pb-16 min-h-screen">
       <SEO 
-        title="Agentes Digitales de IA y Automatización Comercial 24/7"
-        description="Servicio de agencia digital especializado en agentes digitales de voz y texto 24/7 y servicios de automatización de procesos para clínicas, inmobiliarias, hoteles, e-commerce y empresas."
-        keywords="agentes digitales, servicio de agencia digital, servicios automatización, agentes de voz IA, asistentes virtuales, automatización comercial, agentes IA WhatsApp, SKIRION"
-        path="/agentes-digitales"
-        schema={{
-          "@context": "https://schema.org",
-          "@type": "Service",
-          "name": "Agentes Digitales Autónomos y Servicios de Automatización",
-          "provider": {
-            "@type": "ProfessionalService",
-            "name": "SKIRION Media Group",
-            "url": "https://skirionmedia.com"
-          },
-          "serviceType": "Intelligent Digital Agents and Business Automation",
-          "description": "Implementación de agentes digitales de voz y texto 24/7 para filtrado, calificación y captación de clientes de forma automatizada."
-        }}
+        title={t('seo.sectors_title')}
+        description={t('seo.sectors_description')}
+        keywords={t('seo.sectors_keywords')}
+        path="/sectors"
       />
+      
       <BackgroundGrid />
       
-      {/* Background elements for technological feel */}
+      {/* Background ambient lighting */}
       <div className="absolute top-0 left-0 w-full h-full pointer-events-none overflow-hidden -z-0">
-        <div className="absolute top-[10%] left-[10%] w-[500px] h-[500px] bg-brand-primary/5 blur-[150px] rounded-full" />
-        <div className="absolute top-[40%] right-[5%] w-[600px] h-[600px] bg-brand-primary/10 blur-[200px] rounded-full" />
-        <div className="absolute bottom-[10%] left-[20%] w-[400px] h-[400px] bg-brand-primary/5 blur-[120px] rounded-full" />
+        <div className="absolute top-[8%] left-[15%] w-[500px] h-[500px] bg-brand-primary/5 blur-[160px] rounded-full" />
+        <div className="absolute top-[45%] right-[10%] w-[600px] h-[600px] bg-brand-primary/8 blur-[200px] rounded-full" />
       </div>
-      
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
-        {/* Hero Section */}
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+        {/* HERO SECTION */}
         <motion.div 
           initial="hidden"
           animate="visible"
           variants={containerVariants}
-          className="text-center mb-10 md:mb-16"
+          className="text-center mb-12 md:mb-16 max-w-4xl mx-auto"
         >
+          <motion.div variants={itemVariants} className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-brand-primary text-xs font-black uppercase tracking-widest mb-6">
+            <Compass className="w-3.5 h-3.5" />
+            <span>{t('agents_page.badge', 'ESPECIALIZACIÓN SECTORIAL')}</span>
+          </motion.div>
+
           <motion.h1 
             variants={itemVariants} 
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mb-6 md:mb-8 uppercase tracking-tight leading-[1.1] text-white relative inline-block break-words max-w-5xl mx-auto text-center"
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mb-6 uppercase tracking-tight leading-[1.1] text-white"
           >
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[140%] opacity-[0.06] pointer-events-none">
-              <img 
-                src="/logo.png" 
-                alt="" 
-                className="w-full h-full object-contain"
-                referrerPolicy="no-referrer"
-              />
-            </div>
-            <span className="relative z-10">{t('agents_page.hero.title')}</span>
+            {t('agents_page.hero.title')}
           </motion.h1>
-          <motion.p variants={itemVariants} className="text-base sm:text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-8 md:mb-12 whitespace-pre-line leading-relaxed tracking-tight font-light text-center">
+
+          <motion.p 
+            variants={itemVariants} 
+            className="text-base sm:text-lg md:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed font-light"
+          >
             {t('agents_page.hero.subtitle')}
           </motion.p>
-          <motion.div variants={itemVariants}>
-            <a 
-              href="#diagnostico"
-              className="inline-flex items-center space-x-4 px-10 py-5 bg-white text-black rounded-full font-black text-sm uppercase tracking-[0.3em] hover:scale-105 transition-all duration-500 group shadow-xl shadow-white/5"
-            >
-              <span>{t('agents_page.hero.cta')}</span>
-              <ArrowRight className="w-5 h-5 group-hover:translate-x-2 transition-transform" />
-            </a>
-          </motion.div>
         </motion.div>
 
-        {/* Problem Section - A QUI AJUDEM */}
+        {/* 3 CORE SECTORS GRID */}
+        <motion.div 
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-50px" }}
+          variants={containerVariants}
+          className="mb-16 md:mb-24"
+        >
+          <div className="text-center mb-10">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight text-white mb-3">
+              {t('agents_page.sectors_section.title', 'Els 3 Sectors On Generem Màxim Impacte')}
+            </h2>
+            <p className="text-gray-400 text-sm sm:text-base font-light max-w-2xl mx-auto">
+              {t('agents_page.sectors_section.subtitle', 'Descobreix les nostres solucions verticals amb pàgina d\'especialització i arquitectura dedicada.')}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            {sectors.map((sector) => {
+              const imgUrl = sectorImages[sector.id] || sectorImages.hotels;
+              const icon = sectorIcons[sector.id] || <Sparkles className="w-6 h-6 text-brand-primary" />;
+
+              return (
+                <motion.div 
+                  key={sector.id}
+                  variants={itemVariants}
+                  className="group relative rounded-3xl bg-[#0d1117] border border-white/10 hover:border-brand-primary/40 transition-all duration-500 overflow-hidden flex flex-col justify-between shadow-2xl hover:shadow-[0_0_30px_rgba(0,82,255,0.15)]"
+                >
+                  {/* Card Header with Real Photo & Overlay */}
+                  <div className="relative h-56 sm:h-64 w-full overflow-hidden shrink-0">
+                    <img 
+                      src={imgUrl} 
+                      alt={sector.title} 
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 brightness-75 group-hover:brightness-90"
+                      referrerPolicy="no-referrer"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0d1117] via-[#0d1117]/60 to-transparent" />
+                    
+                    {/* Badge top-left */}
+                    <div className="absolute top-4 left-4 flex items-center gap-2 px-3 py-1 bg-black/75 backdrop-blur-md rounded-full border border-white/15 text-[11px] font-bold tracking-wider uppercase text-white">
+                      {icon}
+                      <span>{sector.tag}</span>
+                    </div>
+                  </div>
+
+                  {/* Card Content Body */}
+                  <div className="p-6 sm:p-8 flex flex-col flex-grow justify-between">
+                    <div>
+                      <h3 className="text-xl sm:text-2xl font-black uppercase tracking-tight text-white mb-4 group-hover:text-brand-primary transition-colors">
+                        {sector.title}
+                      </h3>
+
+                      {/* Pain Point */}
+                      <div className="mb-4 pb-4 border-b border-white/5">
+                        <span className="text-[11px] font-black uppercase tracking-widest text-red-400/90 block mb-1">
+                          El Colze d'Ampolla
+                        </span>
+                        <p className="text-xs sm:text-sm text-gray-400 font-light leading-relaxed">
+                          {sector.pain}
+                        </p>
+                      </div>
+
+                      {/* Solution */}
+                      <div className="mb-6">
+                        <span className="text-[11px] font-black uppercase tracking-widest text-brand-primary block mb-1">
+                          Solució Integrada SKIRION
+                        </span>
+                        <p className="text-xs sm:text-sm text-gray-300 font-light leading-relaxed">
+                          {sector.solution}
+                        </p>
+                      </div>
+                    </div>
+
+                    <div>
+                      {/* Metric Tag */}
+                      <div className="p-3 bg-brand-primary/10 border border-brand-primary/25 rounded-xl flex items-center gap-2 text-brand-primary text-xs font-bold mb-6">
+                        <TrendingUp className="w-4 h-4 shrink-0" />
+                        <span className="leading-snug">{sector.metrics}</span>
+                      </div>
+
+                      {/* Action Link */}
+                      <Link 
+                        to={sector.path}
+                        className="w-full py-3.5 px-5 bg-white/10 hover:bg-brand-primary hover:text-black rounded-xl text-white text-xs sm:text-sm font-black uppercase tracking-wider transition-all duration-300 flex items-center justify-between group/btn cursor-pointer"
+                      >
+                        <span>{sector.cta}</span>
+                        <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+                      </Link>
+                    </div>
+                  </div>
+                </motion.div>
+              );
+            })}
+          </div>
+        </motion.div>
+
+        {/* OTHER SECTORS SECTION */}
         <motion.div 
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
           variants={containerVariants}
-          className="mb-14 md:mb-20 grid lg:grid-cols-2 gap-10 items-center"
+          className="mb-16 md:mb-24 p-8 sm:p-12 rounded-3xl bg-gradient-to-r from-white/[0.03] to-white/[0.01] border border-white/10 relative overflow-hidden"
         >
-          <motion.div variants={itemVariants} className="text-center lg:text-left w-full relative">
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full opacity-[0.04] pointer-events-none">
-              <img 
-                src="/logo.png" 
-                alt="" 
-                className="w-full h-full object-contain" 
-                referrerPolicy="no-referrer"
-              />
-            </div>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black mb-4 md:mb-6 uppercase tracking-tight leading-tight text-white relative z-10 break-words w-full">
-              {t('agents_page.sectors.title')}
-            </h2>
-            <div className="text-base sm:text-lg text-gray-300 italic mb-6 font-light tracking-normal leading-relaxed">
-              {t('agents_page.problem.card_text')}
-            </div>
-            <div className="space-y-4 flex flex-col items-center lg:items-start text-center lg:text-left">
-              <div>
-                <p className="text-xl sm:text-2xl md:text-3xl font-black text-white uppercase tracking-tight leading-tight">
-                  {t('agents_page.problem.title')}
-                </p>
+          <div className="absolute -right-20 -bottom-20 w-80 h-80 bg-brand-primary/10 blur-[100px] pointer-events-none" />
+          
+          <div className="grid lg:grid-cols-3 gap-8 items-center relative z-10">
+            <div className="lg:col-span-2 space-y-4">
+              <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/5 border border-white/10 rounded-full text-brand-primary text-xs font-bold uppercase tracking-wider">
+                <HelpCircle className="w-3.5 h-3.5" />
+                <span>Sectorització a Mida</span>
               </div>
-              <div className="text-sm sm:text-base text-gray-400 whitespace-pre-line leading-relaxed font-light tracking-normal">
-                {t('agents_page.problem.text')}
-              </div>
-            </div>
-            <div className="mt-6 pt-6 md:mt-8 md:pt-8 border-t border-white/5 w-full">
-              <p className="text-base sm:text-lg md:text-xl font-bold uppercase tracking-tight text-brand-primary break-words">
-                {t('agents_page.problem.reflection')}
+              <h3 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-white">
+                {t('agents_page.other_sectors.title', '¿Tu negocio pertenece a otro sector?')}
+              </h3>
+              <p className="text-gray-300 text-sm sm:text-base font-light leading-relaxed max-w-2xl">
+                {t('agents_page.other_sectors.desc', 'El nostre nucli d\'automatització, agents digitals i enginyeria web s\'adapta a despatxos professionals, concessions, e-commerce, acadèmies i empreses de serveis B2B.')}
               </p>
             </div>
-          </motion.div>
-          <motion.div variants={itemVariants} className="relative">
-            <div className="absolute inset-0 bg-brand-primary/5 blur-[120px]" />
-            <div className="relative glass-card rounded-[2rem] md:rounded-[2.5rem] p-6 md:p-10 flex flex-col justify-center border border-white/5 bg-white/[0.02]">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="p-5 md:p-6 bg-white/5 rounded-2xl border border-white/10 text-center flex flex-col items-center justify-center">
-                  <div className="text-3xl md:text-4xl font-black text-brand-primary mb-1">{t('agents_page.problem.stats.decision.value')}</div>
-                  <div className="text-[10px] md:text-xs font-black uppercase tracking-widest text-gray-400">{t('agents_page.problem.stats.decision.label')}</div>
-                </div>
-                <div className="p-5 md:p-6 bg-brand-primary rounded-2xl border border-brand-primary shadow-xl shadow-brand-primary/20 text-center flex flex-col items-center justify-center">
-                  <div className="text-3xl md:text-4xl font-black text-black mb-1">{t('agents_page.problem.stats.response.value')}</div>
-                  <div className="text-[10px] md:text-xs font-black uppercase tracking-widest text-black/70">{t('agents_page.problem.stats.response.label')}</div>
-                </div>
-                <div className="p-5 md:p-6 bg-white/5 rounded-2xl border border-white/10 sm:col-span-2 text-center flex flex-col items-center justify-center">
-                  <div className="text-3xl md:text-4xl font-black text-white mb-1">{t('agents_page.problem.stats.margin.value')}</div>
-                  <div className="text-[10px] md:text-xs font-black uppercase tracking-widest text-gray-400">{t('agents_page.problem.stats.margin.label')}</div>
-                </div>
-              </div>
+            
+            <div className="flex flex-col sm:flex-row lg:flex-col gap-4">
+              <Link 
+                to="/contacto"
+                className="px-6 py-4 bg-brand-primary text-black rounded-full font-black text-xs uppercase tracking-widest text-center hover:scale-105 transition-all shadow-lg shadow-brand-primary/25 cursor-pointer"
+              >
+                {t('agents_page.other_sectors.cta', 'Demanar estudi a mida')}
+              </Link>
+              <Link 
+                to="/checklist"
+                className="px-6 py-4 bg-white/5 hover:bg-white/10 text-white rounded-full font-black text-xs uppercase tracking-widest text-center border border-white/10 transition-colors cursor-pointer"
+              >
+                {t('agents_page.connectors.audit_cta', 'Fer Diagnòstic')}
+              </Link>
             </div>
-          </motion.div>
+          </div>
         </motion.div>
 
-        {/* Types Section - COM ET PODEM AJUDAR */}
-        <div className="mb-14 md:mb-20">
-          <motion.h2 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black mb-8 md:mb-12 uppercase tracking-tight text-center leading-tight text-white relative break-words w-full"
-          >
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[150%] opacity-[0.04] pointer-events-none">
-              <img 
-                src="/logo.png" 
-                alt="" 
-                className="w-full h-full object-contain" 
-                referrerPolicy="no-referrer"
-              />
-            </div>
-            <span className="relative z-10">{t('agents_page.types.title')}</span>
-          </motion.h2>
-          <div className="grid md:grid-cols-2 gap-6">
-            {(t('agents_page.types.items', { returnObjects: true }) as any[] || []).map((item) => (
-              <motion.div 
-                key={item.id}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true }}
-                variants={itemVariants}
-                className="glass-card rounded-[2.5rem] p-6 md:p-8 border border-white/5 hover:border-brand-primary/30 transition-all duration-700 bg-white/[0.01]"
-              >
-                <div className="flex flex-col gap-4 text-center items-center">
-                  <div className="space-y-4 flex flex-col items-center">
-                    <h3 className="text-xl sm:text-2xl font-black uppercase tracking-tight text-white">{item.title}</h3>
-                    <p className="text-sm sm:text-base text-gray-400 font-light tracking-normal leading-relaxed">{item.how_it_works}</p>
-                    <div className="pt-4 border-t border-white/5 flex items-center justify-center gap-2 text-white font-bold tracking-tight text-sm sm:text-base">
-                      <CheckCircle2 className="w-5 h-5 text-brand-primary shrink-0" />
-                      <span>{item.result}</span>
-                    </div>
-                  </div>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-
-          {/* Connectors to other Services & Resources */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-10">
+        {/* CONNECTORS TO CORE SERVICES & METHOD */}
+        <div className="mb-16 md:mb-24">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <Link 
               to="/servicios"
               className="p-6 md:p-8 bg-white/[0.02] border border-white/10 hover:border-brand-primary/40 rounded-3xl transition-all duration-300 group flex flex-col justify-between"
             >
               <div>
-                <span className="text-brand-primary text-[10px] font-black uppercase tracking-widest block mb-2">Servicios Integrales</span>
-                <h4 className="text-lg font-bold text-white group-hover:text-brand-primary transition-colors">Servicios de Automatización y Web</h4>
-                <p className="text-gray-400 text-xs sm:text-sm mt-2 font-light leading-relaxed">Explora el catálogo completo de ingeniería web, tours 3D Matterport y automatización de procesos.</p>
+                <span className="text-brand-primary text-[10px] font-black uppercase tracking-widest block mb-2">
+                  {t('agents_page.connectors.services_cta', 'Veure Què Fem')}
+                </span>
+                <h4 className="text-lg font-bold text-white group-hover:text-brand-primary transition-colors">
+                  {t('agents_page.connectors.services_title', '¿Vols veure el catàleg complet de serveis?')}
+                </h4>
+                <p className="text-gray-400 text-xs sm:text-sm mt-2 font-light leading-relaxed">
+                  {t('agents_page.connectors.services_desc', 'Descobreix els nostres serveis d\'agents autònoms, automatització de processos, disseny web GEO i produccions 3D.')}
+                </p>
               </div>
               <div className="mt-6 flex items-center gap-2 text-xs font-black uppercase tracking-wider text-brand-primary">
-                <span>Ver todos los servicios</span>
+                <span>{t('agents_page.connectors.services_cta', 'Veure Què Fem')}</span>
                 <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
@@ -295,63 +278,76 @@ const Agents: React.FC = () => {
               className="p-6 md:p-8 bg-white/[0.02] border border-white/10 hover:border-brand-primary/40 rounded-3xl transition-all duration-300 group flex flex-col justify-between"
             >
               <div>
-                <span className="text-brand-primary text-[10px] font-black uppercase tracking-widest block mb-2">Activación en 30 Días</span>
-                <h4 className="text-lg font-bold text-white group-hover:text-brand-primary transition-colors">Planes y Método de Implementación</h4>
-                <p className="text-gray-400 text-xs sm:text-sm mt-2 font-light leading-relaxed">Conoce cómo estructuramos el acompañamiento continuo y la integración técnica de tu agente digital.</p>
+                <span className="text-brand-primary text-[10px] font-black uppercase tracking-widest block mb-2">
+                  {t('agents_page.connectors.method_cta', 'Veure Plans i Mètode')}
+                </span>
+                <h4 className="text-lg font-bold text-white group-hover:text-brand-primary transition-colors">
+                  {t('agents_page.connectors.method_title', 'Com és el procés d\'activació?')}
+                </h4>
+                <p className="text-gray-400 text-xs sm:text-sm mt-2 font-light leading-relaxed">
+                  {t('agents_page.connectors.method_desc', 'Coneix el nostre mètode de treball estructurat en 30 dies.')}
+                </p>
               </div>
               <div className="mt-6 flex items-center gap-2 text-xs font-black uppercase tracking-wider text-brand-primary">
-                <span>Ver método</span>
+                <span>{t('agents_page.connectors.method_cta', 'Veure Plans i Mètode')}</span>
                 <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
 
             <Link 
-              to="/recursos/guia-automatizacion"
+              to="/checklist"
               className="p-6 md:p-8 bg-white/[0.02] border border-white/10 hover:border-brand-primary/40 rounded-3xl transition-all duration-300 group flex flex-col justify-between"
             >
               <div>
-                <span className="text-brand-primary text-[10px] font-black uppercase tracking-widest block mb-2">Recursos Gratuitos</span>
-                <h4 className="text-lg font-bold text-white group-hover:text-brand-primary transition-colors">Guía de Automatización con IA</h4>
-                <p className="text-gray-400 text-xs sm:text-sm mt-2 font-light leading-relaxed">Aprende los fundamentos para eliminar tareas repetitivas y configurar flujos comerciales automáticos.</p>
+                <span className="text-brand-primary text-[10px] font-black uppercase tracking-widest block mb-2">
+                  {t('agents_page.connectors.audit_cta', 'Fes el Diagnòstic')}
+                </span>
+                <h4 className="text-lg font-bold text-white group-hover:text-brand-primary transition-colors">
+                  {t('agents_page.connectors.audit_title', 'Avalua el teu negoci gratis')}
+                </h4>
+                <p className="text-gray-400 text-xs sm:text-sm mt-2 font-light leading-relaxed">
+                  {t('agents_page.connectors.audit_desc', 'Descobreix els punts de fuga del teu negoci amb el nostre checklist de diagnòstic.')}
+                </p>
               </div>
               <div className="mt-6 flex items-center gap-2 text-xs font-black uppercase tracking-wider text-brand-primary">
-                <span>Leer guía</span>
+                <span>{t('agents_page.connectors.audit_cta', 'Fes el Diagnòstic')}</span>
                 <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
           </div>
         </div>
 
-        {/* Final CTA Section */}
+        {/* FINAL CTA SECTION */}
         <motion.div 
           id="diagnostico"
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
           variants={containerVariants}
-          className="text-center max-w-4xl mx-auto mb-12 md:mb-16"
+          className="text-center max-w-4xl mx-auto"
         >
-          <motion.h2 variants={itemVariants} className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black mb-6 md:mb-8 uppercase tracking-tight leading-tight text-white break-words">
-            {t('agents_page.final_cta.title')}
+          <motion.h2 variants={itemVariants} className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black mb-6 uppercase tracking-tight leading-tight text-white">
+            {t('agents_page.final_cta.title', 'PREPARAT PER ESCALAR LA RENDIBILITAT DEL TEU SECTOR?')}
           </motion.h2>
-          <motion.div variants={itemVariants} className="flex flex-col md:flex-row items-center justify-center gap-4 mb-8 md:mb-14">
+          
+          <motion.div variants={itemVariants} className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
             <Link 
-              to="/checklist"
-              className="w-full md:w-auto px-8 sm:px-10 py-4 sm:py-5 bg-brand-primary text-black rounded-full font-black text-xs sm:text-sm uppercase tracking-[0.2em] sm:tracking-[0.3em] hover:scale-105 transition-all duration-500 shadow-xl shadow-brand-primary/20 cursor-pointer"
+              to="/contacto"
+              className="w-full sm:w-auto px-8 sm:px-10 py-4 sm:py-5 bg-brand-primary text-black rounded-full font-black text-xs sm:text-sm uppercase tracking-widest hover:scale-105 transition-all shadow-xl shadow-brand-primary/20 cursor-pointer"
             >
-              {t('agents_page.final_cta.button1')}
+              {t('agents_page.final_cta.button1', 'Sol·licitar Diagnòstic')}
             </Link>
           </motion.div>
           
-          <motion.div variants={itemVariants} className="pt-8 md:pt-12 border-t border-white/5">
-            <p className="text-gray-500 font-black text-xs uppercase tracking-[0.3em] mb-4">
-              {t('agents_page.final_cta.direct_title')}
+          <motion.div variants={itemVariants} className="pt-8 border-t border-white/5">
+            <p className="text-gray-500 font-black text-xs uppercase tracking-widest mb-4">
+              {t('agents_page.final_cta.direct_title', 'O PARLA DIRECTAMENT AMB EL NOSTRE EQUIP')}
             </p>
             <a 
               href="mailto:info@skirionmedia.com"
-              className="inline-flex w-full sm:w-auto items-center justify-center space-x-3 text-white hover:text-brand-primary transition-colors group px-6 py-3.5 border border-white/10 rounded-full hover:border-brand-primary/50 text-center text-xs uppercase tracking-[0.2em] font-black"
+              className="inline-flex w-full sm:w-auto items-center justify-center space-x-3 text-white hover:text-brand-primary transition-colors group px-6 py-3.5 border border-white/10 rounded-full hover:border-brand-primary/50 text-center text-xs uppercase tracking-widest font-black"
             >
-              <span>{t('agents_page.final_cta.button2')}</span>
+              <span>{t('agents_page.final_cta.button2', 'Contactar per Correu')}</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </a>
           </motion.div>

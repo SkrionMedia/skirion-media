@@ -49,9 +49,9 @@ const Resources: React.FC = () => {
       className="space-y-0 text-white"
     >
       <SEO 
-        title="Recursos i Guies d'Automatització amb IA"
-        description="Explora les nostres guies gratuïtes, checklists de diagnòstic i masterclasses sobre producció massiva de contingut i integració d'agents digitals."
-        keywords="recursos IA, guia automatització, masterclass content engine, checklist fuites conversió, SKIRION"
+        title={t('seo.resources_title')}
+        description={t('seo.resources_description')}
+        keywords={t('seo.resources_keywords')}
         path="/recursos"
       />
       {/* Header Section (DARK) */}
@@ -62,21 +62,23 @@ const Resources: React.FC = () => {
         
         <div className="max-w-7xl mx-auto relative z-10 text-center">
           <div className="space-y-4 md:space-y-6">
-            <motion.h1 
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mb-4 md:mb-6 uppercase tracking-tight leading-[1.1] text-white relative inline-block break-words max-w-4xl mx-auto text-center px-4"
-            >
+            <div className="relative inline-block max-w-4xl mx-auto text-center px-4">
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[140%] opacity-[0.06] pointer-events-none">
                 <img 
-                  src="/logo.png" 
+                  src="/logok.png" 
                   alt="" 
                   className="w-full h-full object-contain"
                   referrerPolicy="no-referrer"
                 />
               </div>
-              <span className="relative z-10">{t('resources.title')}</span>
-            </motion.h1>
+              <motion.h1 
+                initial={{ opacity: 0, scale: 0.95 }}
+                animate={{ opacity: 1, scale: 1 }}
+                className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mb-4 md:mb-6 uppercase tracking-tight leading-[1.1] text-white relative z-10 break-words"
+              >
+                {t('resources.title')}
+              </motion.h1>
+            </div>
             <motion.p 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -132,7 +134,7 @@ const Resources: React.FC = () => {
                 <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-white uppercase tracking-tight leading-tight mb-3 relative inline-block max-w-4xl mx-auto break-words w-full">
                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[150%] opacity-[0.04] pointer-events-none">
                     <img 
-                      src="/logo.png" 
+                      src="/logok.png" 
                       alt="" 
                       className="w-full h-full object-contain"
                       referrerPolicy="no-referrer"

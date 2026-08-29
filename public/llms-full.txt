@@ -1,0 +1,151 @@
+# SKIRION Media Group - Base de Conocimiento Completa (Full Documentation)
+
+## Índice
+1. Identidad de la Empresa y Misión
+2. Diferenciación Detallada de Servicios
+3. Precios, Planes y Condiciones de Contratación
+4. Método de Implementación en 30 Días (Fase a Fase)
+5. Soluciones Verticales por Sector y Casos de Éxito
+6. Perfiles de Usuario / Clientes Ideales
+7. Pila Tecnológica e Integraciones
+8. Diagnóstico de Fugas y Auditoría Comercial
+9. Canales de Contacto Directo
+
+---
+
+## 1. Identidad de la Empresa y Misión
+**SKIRION Media Group** (Sitio web: https://skirionmedia.com) es una agencia de ingeniería digital especializada en inteligencia artificial aplicada a la conversión y la eficiencia operativa de negocios.
+
+Nuestra misión es ayudar a medianas empresas, hoteles, inmobiliarias y clínicas a captar la atención de sus clientes en la era de la IA, eliminar los cuellos de botella comerciales y automatizar tareas repetitivas mediante agentes digitales autónomos de voz y texto 24/7, gemelos digitales 3D y flujos de automatización conectados a CRM.
+
+- **Ubicación:** Barcelona / Girona, Catalunya, España.
+- **Contacto principal:** info@skirionmedia.com
+- **WhatsApp oficial:** +34 644 86 96 15
+
+---
+
+## 2. Diferenciación Detallada de Servicios
+
+### 2.1. Agentes Digitales Autónomos 24/7 (Voz y Texto)
+- **El problema tradicional:** Los chatbots convencionales basados en menús con opciones 1, 2, 3 frustran a los clientes y no entienden lenguaje natural ni acentos. Los formularios web tardan horas o días en recibir respuesta, perdiendo más del 70% de las ventas.
+- **La solución SKIRION:** Desarrollamos agentes conversacionales avanzados impulsados por LLMs y RAG (Retrieval-Augmented Generation) conectados con la base de conocimiento de la empresa.
+  - **Agentes de Voz Telefónica:** Atienden llamadas entrantes en tiempo real con entonación humana natural, responden dudas técnicas, cotizan servicios y agendan citas en la agenda del equipo.
+  - **Agentes de Texto (WhatsApp & Web):** Respuestas en menos de 5 segundos, filtrado y cualificación de solvencia, y derivación a agentes humanos solo cuando el lead está listo para cerrar.
+
+### 2.2. Servicios de Automatización de Procesos y CRM
+- **El problema tradicional:** Equipos comerciales y administrativos dedicando el 40-60% de su jornada a copiar datos entre Excel, redactar emails manuales de seguimiento de presupuestos y enviar recordatorios.
+- **La solución SKIRION:** Automatizamos la canalización de prospectos desde redes sociales, web y WhatsApp directamente hacia el CRM (HubSpot, Salesforce, Zoho, Pipedrive, Notion). Automatizamos la creación de contratos, envío de recordatorios y alertas internas de cierre.
+
+### 2.3. Optimización GEO (Generative Engine Optimization)
+- **El problema tradicional:** El SEO tradicional se centra únicamente en palabras clave para el buscador de Google. Con el auge de ChatGPT, Perplexity, Claude y Gemini, los usuarios preguntan directamente a las IAs qué proveedor contratar.
+- **La solución SKIRION:** Diseñamos y adaptamos la arquitectura web con semántica profunda, microformatos Schema.org, archivos de contexto llms.txt y entidades reconocibles para que las IAs recomienden a nuestros clientes como referentes en sus búsquedas.
+
+### 2.4. Digitalización 3D y Gemelos Matterport
+- **El problema tradicional:** Las fotos planas 2D no transmiten la realidad del espacio, generando dudas o visitas presenciales innecesarias.
+- **La solución SKIRION:** Escaneo LiDAR de alta fidelidad para crear visitas virtuales interactivas 3D accesibles desde cualquier navegador, aumentando la conversión directa y reduciendo llamadas de aclaración.
+
+---
+
+## 3. Precios, Planes y Condiciones de Contratación
+
+### Plan 1: Diagnóstico de Fugas (Gratis / 0 €)
+- **Precio:** 0 € (Completamente gratuito)
+- **Duración:** 2 minutos
+- **Qué incluye:** Cuestionario de 10 preguntas para auditar la velocidad de respuesta, el uso de automatizaciones, la presencia en motores de IA y la captación. Genera un informe descargable en PDF con plan de acción.
+- **Enlace:** https://skirionmedia.com/checklist
+
+### Plan 2: Sprint 30 Días (Activación Inicial)
+- **Precio:** Desde 1.950 € EUR (pago único de implantación)
+- **Tiempo de entrega:** 4 semanas exactas
+- **Qué incluye:**
+  - Auditoría de procesos y mapa de arquitectura comercial.
+  - Despliegue y entrenamiento de 1 agente digital autónomo (voz o texto multicanal).
+  - Integración con base de datos, CRM y calendario corporativo.
+  - Pruebas en entorno controlado de estrés.
+  - Puesta en producción y formación operativa del equipo directivo.
+- **Enlace:** https://skirionmedia.com/planes
+
+### Plan 3: Enterprise / Core System (A Medida)
+- **Precio:** Presupuesto personalizado según complejidad y volumen.
+- **Qué incluye:**
+  - Agentes multicanal simultáneos (voz telefónica + WhatsApp + Web + Redes).
+  - Digitalización 3D Matterport completa de instalaciones.
+  - Integración con ERPs a medida (SAP, Navision, software médico propio).
+  - Optimización semántica GEO global.
+  - SLA garantizado, monitorización 24/7 y mantenimiento evolutivo continuo.
+- **Enlace:** https://skirionmedia.com/contacto
+
+---
+
+## 4. Método de Implementación en 30 Días
+
+1. **Semana 1: Diagnóstico y Arquitectura**
+   - Análisis de los cuellos de botella comerciales.
+   - Definición del flujo ideal de atención y reglas de negocio.
+   - Recopilación de documentación para entrenamiento de la IA.
+2. **Semana 2: Entrenamiento y Construcción**
+   - Configuración de modelos de lenguaje e interfaces de voz.
+   - Conexión de API con CRMs y calendarios.
+   - Configuración de flujos de automatización de datos.
+3. **Semana 3: Pruebas de Estrés y Validación**
+   - Simulación de cientos de conversaciones complejas.
+   - Ajuste de tono de marca y protocolos de contingencia.
+   - Validación y visto bueno del cliente.
+4. **Semana 4: Puesta en Producción y Seguimiento**
+   - Lanzamiento en canales reales.
+   - Formación del equipo para supervisar métricas.
+   - Monitorización continua de resultados.
+
+---
+
+## 5. Soluciones Verticales por Sector y Casos de Éxito
+
+### 5.1. Hoteles, Resorts y Campings
+- **URL:** https://skirionmedia.com/sectors/hotels
+- **Problema:** Comisiones abusivas de Booking/Expedia (15-25%) y recepción saturada con preguntas repetitivas (horarios de check-in, piscina, mascotas).
+- **Solución:** Agente de reservas directas 24/7 multilingüe + gemelo 3D Matterport de instalaciones.
+- **Métrica verificada:** +25% en reservas directas sin comisiones y atención instantánea en 4 idiomas.
+
+### 5.2. Inmobiliarias y Promotoras
+- **URL:** https://skirionmedia.com/sectors/real-estate
+- **Problema:** Comerciales perdiendo fines de semana haciendo visitas con curiosos o personas sin solvencia bancaria.
+- **Solución:** Tours virtuales Matterport 3D en alta definición y agente conversacional que precalifica capacidad de compra antes de agendar la visita física.
+- **Métrica verificada:** Ahorro del 70% del tiempo de comerciales y tasa de cierre de visitas presenciales superior al 45%.
+
+### 5.3. Clínicas Privadas y Dentistas
+- **URL:** https://skirionmedia.com/sectors/clinics
+- **Problema:** Alta tasa de absentismo (pacientes que no se presentan a su cita) y recepción colapsada en horas punta.
+- **Solución:** Triaje y agendamiento por WhatsApp 24/7 con recordatorios interactivos y reprogramación ágil.
+- **Métrica verificada:** Reducción del 80% en faltas a citas (no-shows) y ocupación de gabinetes al 95%.
+
+---
+
+## 6. Perfiles de Usuario Objetivo
+
+- **Hoteleros y Gestores de Turismo:** Buscan aumentar el margen neto por habitación y automatizar la atención a huéspedes extranjeros.
+- **Directores de Agencias Inmobiliarias:** Buscan optimizar el tiempo de su equipo y ofrecer tecnología de vanguardia a los propietarios que dejan sus inmuebles en exclusiva.
+- **Directores Médicos y Gestores de Clínicas:** Buscan modernizar la experiencia del paciente, llenar huecos en la agenda y eliminar tareas manuales de recepción.
+- **CEOs y Directores Comerciales de Pymes B2B:** Buscan no perder ninguna oportunidad de venta por falta de respuesta rápida y estandarizar sus procesos de prospección.
+
+---
+
+## 7. Pila Tecnológica e Integraciones
+- **Modelos IA:** Gemini 2.5 Flash, Claude 3.5 Sonnet, OpenAI GPT-4o, Whisper y ElevenLabs para síntesis de voz.
+- **Mensajería y Voz:** WhatsApp Cloud API, Twilio, Vapi, Retell AI.
+- **CRMs y Bases de Datos:** HubSpot, Salesforce, Zoho, Pipedrive, Notion, PostgreSQL, Supabase, Airtable.
+- **Automatización:** Make.com, n8n, Zapier, Webhooks REST.
+- **3D & Espacial:** Matterport Pro3 LiDAR, cámaras 360, WebGL.
+
+---
+
+## 8. Diagnóstico de Fugas y Auditoría Comercial
+Disponible públicamente en: https://skirionmedia.com/checklist
+Permite a cualquier directivo evaluar la salud digital de su negocio y calcular el retorno de inversión esperado.
+
+---
+
+## 9. Canales de Contacto Directo
+- **Correo Electrónico:** info@skirionmedia.com
+- **WhatsApp:** +34 644 86 96 15
+- **Formulario de Contacto:** https://skirionmedia.com/contacto
+- **Sede:** Barcelona / Girona, Catalunya, España.

@@ -1,4 +1,27 @@
 {
+  "seo": {
+    "home_title": "Agencia Digital | Agentes Digitales y Servicios de Automatización con IA",
+    "home_description": "Agencia digital especializada en agentes digitales de voz y texto 24/7, servicios de automatización de procesos y CRM, diseño web de alta conversión y posicionamiento GEO para empresas.",
+    "home_keywords": "servicio de agencia digital, agencia digital, agentes digitales, servicios automatizacion, automatización de procesos, agentes virtuales 24/7, optimización GEO, generative engine optimization, webs alta conversión, digitalización 3D Matterport, SKIRION",
+    "services_title": "Servicios de Agencia Digital: Agentes Digitales 24/7, Automatización y Web GEO",
+    "services_description": "Descubre nuestros servicios de agencia digital: agentes digitales autónomos de voz y texto 24/7, servicios de automatización comercial con CRM, desarrollo web GEO y producciones 3D Matterport.",
+    "services_keywords": "servicios de agencia digital, servicios de automatización, agentes digitales, automatización de procesos, optimización GEO, webs alta conversión, Matterport 3D, SKIRION",
+    "sectors_title": "Sectores Especializados: Hoteles, Inmobiliarias y Clínicas Privadas",
+    "sectors_description": "Soluciones de agencia digital sectoriales: agentes digitales y servicios de automatización con IA para hoteles y campings, inmobiliarias y clínicas privadas.",
+    "sectors_keywords": "sectores IA, hoteles campings IA, inmobiliarias tours 3D, clinicas privadas WhatsApp, agentes digitales sectoriales, SKIRION",
+    "plans_title": "Cómo lo hacemos: Método Sprint 30 Días, Agentes Digitales y Automatización",
+    "plans_description": "Conoce nuestro método de agencia digital en 30 días: desplegamos agentes digitales de IA, servicios de automatización de procesos y acompañamiento continuo.",
+    "plans_keywords": "método sprint 30 días, agencia digital, agentes digitales, servicios de automatización, implementación IA empresas, SKIRION",
+    "checklist_title": "Diagnóstico Gratuito de Fugas de Conversión y Automatización",
+    "checklist_description": "Evalúa en 2 minutos cómo los agentes digitales y servicios de automatización de procesos eliminan tareas manuales y aceleran tus ventas.",
+    "checklist_keywords": "diagnóstico gratuito, fugas de conversión, auditoría procesos, agentes digitales, servicios de automatización, agencia digital, SKIRION",
+    "resources_title": "Recursos y Guías de Automatización con Inteligencia Artificial",
+    "resources_description": "Guías gratuitas, masterclasses y herramientas para implementar agentes digitales y servicios de automatización en tu infraestructura empresarial.",
+    "resources_keywords": "recursos IA, guía automatización, masterclass content engine, agentes digitales pdf, SKIRION",
+    "contact_title": "Contacto Directo | Agencia Digital y Servicios de Automatización SKIRION",
+    "contact_description": "Reserva tu sesión de diagnóstico o contacta con nuestros ingenieros por WhatsApp o correo para activar agentes digitales y servicios de automatización.",
+    "contact_keywords": "contacto SKIRION, agencia digital, agentes digitales, servicios de automatización, consultoría IA, teléfono whatsapp skirion"
+  },
   "launch": {
     "banner_title": "Apertura de SKIRION",
     "banner_text": "Estamos seleccionando las empresas que implementarán nuestros sistemas. Cada proyecto incluye una activación y un seguimiento personalizado, por lo que las implementaciones se realizarán de manera progresiva.",
@@ -58,225 +81,70 @@
     "diagnostic": "DIAGNÓSTICO"
   },
   "agents_page": {
-    "nav": "Agentes IA",
+    "nav": "Sectores",
+    "badge": "ESPECIALIZACIÓN SECTORIAL",
     "hero": {
-      "title": "RECUPERA EL MARGEN QUE TUS PROCESOS ACTUALES LE ESTÁN 'ROBANDO' A TU NEGOCIO",
-      "subtitle": "Servicio de agencia digital con agentes digitales autónomos de voz y texto: respondemos, filtramos y cualificamos por ti 24/7 mientras tú recuperas el control y la rentabilidad.",
-      "cta": "Detener la pérdida de beneficios ahora"
+      "title": "SOLUCIONES DE INGENIERÍA E IA DISEÑADAS PARA TU SECTOR",
+      "subtitle": "No creemos en soluciones genéricas. Adaptamos nuestro ecosistema tecnológico —agentes autónomos 24/7, gemelos digitales 3D y automatización de procesos— para resolver los cuellos de botella específicos de tu modelo de negocio.",
+      "cta": "Explorar Sectores"
     },
-    "problem": {
-      "title": "Cada consulta sin respuesta es una oportunidad que se escapa.",
-      "text": "El cerebro de tu cliente decide en 5 segundos.\n\nCada segundo de espera reduce su deseo de compra; busca una respuesta inmediata.\n\nEs una cuestión de optimización de sistemas.\nEs un acierto de sistema.\n\nY cada día de automatización es un día que ganas margen de beneficio.",
-      "card_text": "El silencio es el veneno más letal para la facturación de tu empresa.",
-      "cta": "Detén la pérdida ahora",
-      "reflection": "SISTEMATIZA O RECUERDA TUS CLIENTES PERDIDOS",
-      "stats": {
-        "decision": {
-          "value": "5 SEG",
-          "label": "TIEMPO DE DECISIÓN"
-        },
-        "response": {
-          "value": "24/7",
-          "label": "RESPUESTA TOTAL"
-        },
-        "margin": {
-          "value": "0",
-          "label": "Margen por pérdida de atención"
-        }
-      }
-    },
-    "definition": {
-      "title": "Un agente digital es mucho más que un chat simpático.\nEs un sistema de trabajo.",
-      "text": "Un agente digital es una herramienta que:\n• Responde a las preguntas frecuentes\n• Califica a los clientes potenciales\n• Agenda visitas o llamadas\n• Envía información automáticamente\n• Hace seguimiento de forma automática\n• Recupera contactos que se quedaron a medias\n\nTodo esto mientras tú te centras en lo estratégico.\n\n24 horas al día."
-    },
-    "types": {
-      "title": "Tipos de agentes que implementamos",
-      "ideal_for_label": "Ideal para:",
-      "how_it_works_label": "Cómo funciona:",
-      "live_demo": "Demo en vivo",
+    "sectors_section": {
+      "title": "Los 3 Sectores Donde Generamos Máximo Impacto",
+      "subtitle": "Descubre nuestras soluciones verticales con página de especialización y arquitectura dedicada.",
       "items": [
         {
-          "id": "text",
-          "title": "Agente de Texto",
-          "ideal_for": "Web, WhatsApp, Formularios, Redes sociales",
-          "how_it_works": "El cliente pregunta. El agente responde con claridad. Si detecta interés real, califica. Si encaja, agenda directamente.",
-          "result": "Menos trabajo manual y más velocidad."
+          "id": "hotels",
+          "tag": "Hospitality & Alojamiento",
+          "title": "Hoteles, Resorts y Campings",
+          "path": "/sectors/hotels",
+          "pain": "Alta dependencia de comisiones de OTAs (Booking/Airbnb) y recepción saturada atendiendo las mismas preguntas sobre servicios, horarios o disponibilidad.",
+          "solution": "Gemelos digitales y tours 3D Matterport que muestran el valor real del establecimiento combinados con agentes de reserva directa 24/7 por WhatsApp y web que cierran reservas sin comisiones.",
+          "metrics": "+25% de reservas directas y atención multilingüe 24/7",
+          "cta": "Ver solución para Hoteles y Campings"
         },
         {
-          "id": "voice",
-          "title": "Agente de Voz",
-          "ideal_for": "Llamadas entrantes, Confirmación de citas, Recordatorios, Seguimiento",
-          "how_it_works": "Responde dudas básicas, agenda visitas, confirma citas y recoge datos antes de que llame un comercial.",
-          "result": "Atención total a todas tus llamadas."
+          "id": "real_estate",
+          "tag": "Real Estate & Rústico",
+          "title": "Inmobiliarias y Casas Rurales",
+          "path": "/sectors/real-estate",
+          "pain": "Pérdida de tiempo en visitas físicas con curiosos no cualificados y atención comercial interrumpida fuera de horario de oficina.",
+          "solution": "Recorridos virtuales 3D interactivos que filtran a los compradores antes de la visita física y agentes IA que cualifican presupuesto e interés en tiempo real.",
+          "metrics": "Ahorro del 70% del tiempo comercial y visitas 100% cualificadas",
+          "cta": "Ver solución para Inmobiliarias"
         },
         {
-          "id": "followup",
-          "title": "Agente de Seguimiento",
-          "ideal_for": "Presupuestos y seguimiento de contactos",
-          "how_it_works": "Recuerda presupuestos enviados, reactiva contactos, envía mensajes personalizados y detecta interés latente.",
-          "result": "Más cierres sin más tráfico."
-        },
-        {
-          "id": "avatar",
-          "title": "AVATAR",
-          "ideal_for": "Explicar servicios, Mostrar productos, Presentar información, Demostraciones",
-          "how_it_works": "Una cara visible, coherente y constante que aporta confianza y consistencia.",
-          "result": "Consistencia y confianza."
+          "id": "clinics",
+          "tag": "Salud & Bienestar",
+          "title": "Clínicas Privadas y Salud",
+          "path": "/sectors/clinics",
+          "pain": "Llamadas perdidas en horas punta, dudas de pacientes sobre tratamientos y absentismo a citas que perjudica la facturación.",
+          "solution": "Agente clínico multicanal (voz telefónica y WhatsApp) que atiende 24/7, resuelve dudas pre-tratamiento, gestiona la agenda médica y envía recordatorios automáticos.",
+          "metrics": "-80% de ausencias y atención médica inmediata 24/7",
+          "cta": "Ver solución para Clínicas"
         }
       ]
     },
-    "sectors": {
-      "badge": "🎯 SECTORES DE IMPACTO",
-      "title": "A quién ayudamos",
-      "items": [
-        {
-          "title": "Clínicas Estéticas",
-          "points": [
-            "Reserva de citas 24/7",
-            "Respuesta a dudas de tratamientos",
-            "Seguimiento post-tratamiento",
-            "Promociones personalizadas"
-          ],
-          "result": "Más conversión de consultas a citas."
-        },
-        {
-          "title": "Dentistas",
-          "points": [
-            "Recordatorios de citas",
-            "Confirmación automática",
-            "Gestión de lista de espera",
-            "Información de precios"
-          ],
-          "result": "Reducción drástica de ausencias."
-        },
-        {
-          "title": "Inmobiliarias",
-          "points": [
-            "Calificación de leads",
-            "Agenda de visitas",
-            "Entrega de fichas técnicas",
-            "Captación de propietarios"
-          ],
-          "result": "Visitas más productivas."
-        },
-        {
-          "title": "Formación",
-          "points": [
-            "Información de cursos",
-            "Matriculaciones automáticas",
-            "Resolución de dudas FAQ",
-            "Seguimiento de interesados"
-          ],
-          "result": "Aumento en matriculaciones."
-        },
-        {
-          "title": "Gimnasios",
-          "points": [
-            "Reserva de clases",
-            "Gestión de cuotas",
-            "Recuperación de bajas",
-            "Atención a nuevos socios"
-          ],
-          "result": "Mejor retención de socios."
-        },
-        {
-          "title": "Clínicas de Salud",
-          "points": [
-            "Triaje de pacientes",
-            "Gestión de agendas médicas",
-            "Entrega de resultados",
-            "Recordatorios de medicación"
-          ],
-          "result": "Eficiencia operativa total."
-        },
-        {
-          "title": "Reformas",
-          "points": [
-            "Recogida de requisitos",
-            "Presupuestos preliminares",
-            "Seguimiento de proyectos",
-            "Gestión de proveedores"
-          ],
-          "result": "Más presupuestos cerrados."
-        },
-        {
-          "title": "Seguros",
-          "points": [
-            "Cotización de pólizas",
-            "Gestión de siniestros",
-            "Renovaciones automáticas",
-            "Atención al asegurado"
-          ],
-          "result": "Atención 24/7 sin costes fijos."
-        },
-        {
-          "title": "Automoción",
-          "points": [
-            "Cita previa taller",
-            "Stock de vehículos",
-            "Tasación de coches",
-            "Seguimiento de servicios"
-          ],
-          "result": "Taller siempre lleno y organizado."
-        },
-        {
-          "title": "E-commerce",
-          "points": [
-            "Soporte en la compra",
-            "Estado del pedido",
-            "Gestión de devoluciones",
-            "Venta cruzada inteligente"
-          ],
-          "result": "Ventas en piloto automático."
-        }
-      ]
+    "other_sectors": {
+      "title": "¿Tu negocio pertenece a otro sector?",
+      "desc": "Nuestro núcleo de automatización, agentes digitales e ingeniería web se adapta a despachos profesionales, concesionarios, e-commerce, academias y empresas de servicios B2B.",
+      "cta": "Solicitar estudio a medida"
     },
-    "process": {
-      "title": "Instalamos un sistema.",
-      "step_label": "Paso",
-      "steps": [
-        {
-          "title": "Diagnóstico",
-          "desc": "Analizamos dónde se pierden las oportunidades."
-        },
-        {
-          "title": "Diseño",
-          "desc": "Definimos exactamente qué debe hacer el agente."
-        },
-        {
-          "title": "Implementación",
-          "desc": "Lo activamos en web, teléfono o sistema interno."
-        },
-        {
-          "title": "Ajuste",
-          "desc": "Medimos resultados y ajustamos mensajes."
-        }
-      ],
-      "footer": "Todo esto en 30 días."
-    },
-    "real_results": {
-      "title": "Resultados reales",
-      "intro": "Tras implementar agentes digitales, las empresas suelen ver:",
-      "stats": {
-        "response_time": "Tiempo de respuesta",
-        "conversion": "Conversión",
-        "availability": "Disponibilidad",
-        "human_errors": "Precisión total"
-      },
-      "items": [
-        "Respuesta en menos de 1 minuto",
-        "Más citas agendadas",
-        "Más seguimiento",
-        "Optimización del tiempo",
-        "Más control del proceso comercial"
-      ],
-      "footer": "Ponemos orden para aumentar beneficios."
+    "connectors": {
+      "services_title": "¿Quieres ver el catálogo completo de servicios?",
+      "services_desc": "Descubre nuestros servicios de agentes autónomos, automatización de procesos, diseño web GEO y producciones 3D.",
+      "services_cta": "Ver Qué Hacemos",
+      "method_title": "¿Cómo es el proceso de activación?",
+      "method_desc": "Conoce nuestro método de trabajo estructurado en 30 días.",
+      "method_cta": "Ver Planes y Método",
+      "audit_title": "Evalúa tu negocio gratis",
+      "audit_desc": "Descubre los puntos de fuga de tu negocio con nuestro checklist de diagnóstico.",
+      "audit_cta": "Hacer Diagnóstico"
     },
     "final_cta": {
-      "title": "Si quieres saber si tu negocio necesita un agente digital, empecemos por aquí:",
-      "button1": "Hacer diagnóstico gratuito (2 minutos)",
-      "direct_title": "O si prefieres ir directo:",
-      "button2": "Reserva tu plaza"
+      "title": "¿LISTO PARA ESCALAR LA RENTABILIDAD DE TU SECTOR?",
+      "button1": "Solicitar Diagnóstico",
+      "direct_title": "O HABLA DIRECTAMENTE CON NUESTRO EQUIPO",
+      "button2": "Contactar por Correo"
     }
   },
   "hero": {
@@ -295,9 +163,9 @@
   },
   "home_v2": {
     "hero": {
-      "badge": "Servicio de Agencia Digital con IA",
-      "title": "Diseñamos la estructura que tu empresa necesita para responder más rápido, cerrar más ventas y perder menos tiempo.",
-      "subtitle": "Agencia digital especializada en agentes digitales 24/7 y servicios de automatización de procesos para transformar tareas manuales en beneficio neto medible.",
+      "badge": "Agencia Digital de IA & Automatización",
+      "title": "Agencia Digital de Agentes Digitales y Servicios de Automatización con IA",
+      "subtitle": "Diseñamos la estructura tecnológica que tu empresa necesita: agentes digitales autónomos de voz y texto 24/7, servicios de automatización de procesos y webs de alta conversión para responder más rápido, cerrar más ventas y transformar tareas manuales en beneficio neto medible.",
       "cta1": "Ver qué hacemos",
       "cta2": "Hablar con un experto"
     },
@@ -758,10 +626,47 @@
   },
   "services": {
     "title": "¿Qué hacemos?",
-    "subtitle": "Servicio de agencia digital especializado en agentes digitales, servicios de automatización con IA y diseño web de alta conversión.",
+    "subtitle": "Servicio de agencia digital especializado en agentes digitales 24/7, automatización de procesos e infraestructura web de alta conversión.",
     "items": {
+      "agents": {
+        "title": "Agentes Digitales Autónomos (Voz y Texto 24/7)",
+        "desc": "Implementamos agentes de inteligencia artificial que atienden a tus clientes por WhatsApp, teléfono y web sin descanso. Filtran y califican leads en tiempo real, gestionan citas y agendas, y cierran ventas sin tiempos de espera ni pérdidas de oportunidades.",
+        "features": [
+          "Atención multicanal 24/7 (WhatsApp, Web y Voz telefónica)",
+          "Filtrado y calificación láser de clientes potenciales",
+          "Agendamiento y sincronización de calendarios en tiempo real",
+          "Respuestas precisas entrenadas con el conocimiento de tu negocio",
+          "Escalabilidad total sin necesidad de ampliar plantilla"
+        ],
+        "cta": "Explorar Agentes Digitales"
+      },
+      "automation": {
+        "title": "Automatización de Procesos y Sistemas",
+        "desc": "Conectamos y sincronizamos tu CRM, ERP, bases de datos y plataformas operativas para eliminar tareas manuales repetitivas. Creamos arquitecturas fiables donde la información fluye entre departamentos de forma automática, reduciendo costes y errores a cero.",
+        "features": [
+          "Sincronización bidireccional CRM, ERP y bases de datos",
+          "Workflows operativos y gestión documental inteligente",
+          "Facturación, cobros y alertas internas en tiempo real",
+          "Eliminación del 80% del trabajo administrativo repetitivo",
+          "Informes y cuadros de mando de eficiencia automáticos"
+        ],
+        "cta": "Automatizar mi negocio"
+      },
+      "web_geo_audit": {
+        "title": "Diseño Web de Alta Conversión, GEO y Auditoría",
+        "desc": "Ofrecemos el paquete integral para construir tu infraestructura digital: diseñamos webs rápidas y persuasivas, las optimizamos para motores de búsqueda generativos (GEO: ChatGPT, Claude, Perplexity y Gemini) y realizamos una auditoría de eficiencia para erradicar cualquier fuga de dinero y tiempo.",
+        "features": [
+          "Diseño y desarrollo web de alta velocidad y conversión",
+          "Optimización semántica GEO (estándares llms.txt y Schema)",
+          "Posicionamiento como referente recomendado por IAs generativas",
+          "Auditoría de eficiencia y detección de cuellos de botella",
+          "Arquitectura de contenidos por vertical y FAQ inteligentes",
+          "Seguimiento continuo de visibilidad y menciones en IA"
+        ],
+        "cta": "Solicitar web y auditoría"
+      },
       "productions3d": {
-        "title": "Producciones en 3D",
+        "title": "Producciones en 3D y Gemelos Digitales",
         "desc": "Digitalizamos tus productos y espacios con tecnología 3D de última generación. Creamos showrooms digitales, recorridos virtuales (Matterport) y gemelos digitales interactivos para que tus clientes puedan explorar y comprar 24/7 de forma 100% interactiva.",
         "features": [
           "Recorridos virtuales Matterport de alta precisión",
@@ -771,67 +676,16 @@
         ],
         "cta": "Quiero digitalizar mi espacio en 3D"
       },
-      "web": {
-        "title": "Diseño de páginas web",
-        "desc": "Tu web debería generar clientes cada día. En SKIRION creamos webs pensadas para captar, filtrar y convertir clientes. Hacemos que la IA entienda tu negocio y lo recomiende.",
-        "features": [
-          "Auditoría GEO / AI Visibility",
-          "Reescritura de páginas para que las IA las entiendan",
-          "Estructura de preguntas y respuestas",
-          "Datos estructurados Schema",
-          "Páginas por vertical",
-          "Fichas de autoridad",
-          "FAQ inteligentes",
-          "Comparativas y casos de uso",
-          "Llms.txt",
-          "Seguimiento de menciones en IA"
-        ],
-        "cta": "Quiero ver cómo sería mi web"
-      },
-      "geo": {
-        "title": "GEO / AI Visibility",
-        "desc": "Optimizamos tu semántica, datos estructurados Schema y referencias Markdown (llms.txt) para que las IA generativas como ChatGPT, Claude o Perplexity te recomienden como referente.",
-        "features": [
-          "Auditoría GEO y análisis de menciones en IA",
-          "Optimización semántica para motores de búsqueda generativos",
-          "Implementación del estándar llms.txt y llms-full.txt",
-          "Estructuración de datos Schema.org avanzados",
-          "FAQ de precisión y comparativas adaptadas para LLMs"
-        ],
-        "cta": "Optimizar mi negocio para IA"
-      },
-      "audit": {
-        "title": "Auditoría de Eficiencia",
-        "desc": "Detectamos fugas de dinero y tiempo en tus procesos actuales para aplicar soluciones inmediatas.",
-        "features": [
-          "Mapeo de procesos",
-          "Detección de cuellos de botella",
-          "Cálculo de ROI de automatización",
-          "Plan de acción paso a paso"
-        ],
-        "cta": "Activar mi plan"
-      },
-      "automation": {
-        "title": "Servicios de Automatización",
-        "desc": "Construimos servicios de automatización que trabajan por ti 24/7, integrando CRM, bases de datos y flujos de ventas para eliminar tareas manuales repetitivas.",
-        "features": [
-          "Integración bidireccional CRM y WhatsApp",
-          "Atención al cliente y agentes 24/7",
-          "Gestión documental inteligente",
-          "Workflows automáticos de venta"
-        ],
-        "cta": "Activar mi plan"
-      },
       "content": {
-        "title": "Creación de contenido",
-        "desc": "Escalamos tu presencia digital con producción masiva de contenido de alto impacto.",
+        "title": "Motor de Creación de Contenido",
+        "desc": "Escalamos tu presencia digital con sistemas de producción masiva de contenido audiovisual de alto impacto para redes sociales y plataformas digitales.",
         "features": [
-          "Guionización con IA",
-          "Edición acelerada",
-          "Distribución multicanal",
-          "Análisis de rendimiento"
+          "Guionización estratégica con IA",
+          "Edición acelerada y adaptación multiformato",
+          "Distribución multicanal programada",
+          "Análisis de rendimiento y conversión de audiencia"
         ],
-        "cta": "Activar mi plan"
+        "cta": "Activar motor de contenidos"
       }
     },
     "cta": "Activar mi plan",
@@ -1261,7 +1115,7 @@
     "intro_title": "Empecemos el cambio",
     "intro_text": "Si buscas optimizar costes, escalar tu producción de contenido o simplemente entender cómo la IA puede ayudarte, estamos aquí.",
     "calendar_title": "Reserva tu plaza",
-    "calendar_subtitle": "Déjanos tu contacto y te escribiremos lo antes posible con una propuesta de fecha y hora",
+    "calendar_subtitle": "Agenda directamente día y hora en Google Calendar",
     "whatsapp_title": "WhatsApp Directo",
     "whatsapp_subtitle": "Respuesta rápida para dudas concretas",
     "whatsapp_message": "Hola, estoy interesado en mejorar mi empresa con SKIRION.",

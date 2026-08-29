@@ -1,4 +1,27 @@
 {
+  "seo": {
+    "home_title": "Agència Digital | Agents Digitals i Serveis d'Automatització amb IA",
+    "home_description": "Agència digital a Catalunya especialitzada en agents digitals de veu i text 24/7, serveis d'automatització de processos de negoci, webs d'alta conversió i optimització GEO.",
+    "home_keywords": "agència digital, agents digitals, serveis d'automatització, agència digital IA, automatització de processos, agents de veu 24/7, optimització GEO, generative engine optimization, webs alta conversió, digitalització 3D Matterport, SKIRION",
+    "services_title": "Serveis d'Agència Digital: Agents Digitals 24/7, Automatització i Web GEO",
+    "services_description": "Descobreix els nostres serveis d'agència digital: agents digitals autònoms de veu i text 24/7, serveis d'automatització comercial amb CRM, desenvolupament web GEO i produccions 3D Matterport.",
+    "services_keywords": "serveis d'agència digital, serveis d'automatització, agents digitals, automatització de processos, optimització GEO, webs alta conversió, Matterport 3D, SKIRION",
+    "sectors_title": "Sectors Especialitzats: Hotels, Immobiliàries i Clíniques Privades",
+    "sectors_description": "Solucions d'agència digital sectorials: agents digitals i serveis d'automatització amb IA per a hotels i càmpings, immobiliàries i clíniques privades.",
+    "sectors_keywords": "sectors IA, hotels campings IA, immobiliàries tours 3D, cliniques privades WhatsApp, agents digitals sectorials, SKIRION",
+    "plans_title": "Com ho fem: Mètode Sprint 30 Dies, Agents Digitals i Automatització",
+    "plans_description": "Coneix el nostre mètode d'agència digital en 30 dies: despleguem agents digitals d'IA, serveis d'automatització de processos i acompanyament continu.",
+    "plans_keywords": "mètode sprint 30 dies, agència digital, agents digitals, serveis d'automatització, implementació IA empreses, SKIRION",
+    "checklist_title": "Diagnòstic Gratuït de Fregues de Conversió i Automatització",
+    "checklist_description": "Avalua en 2 minuts com els agents digitals i serveis d'automatització de processos eliminen tasques manuals i acceleren les teves vendes.",
+    "checklist_keywords": "diagnòstic gratuït, fregues de conversió, auditoria processos, agents digitals, serveis d'automatització, agència digital, SKIRION",
+    "resources_title": "Recursos i Guies d'Automatització amb Intel·ligència Artificial",
+    "resources_description": "Guies gratuïtes, masterclasses i eines per implementar agents digitals i serveis d'automatització en la teva infraestructura de negoci.",
+    "resources_keywords": "recursos IA, guia automatització, masterclass content engine, agents digitals pdf, SKIRION",
+    "contact_title": "Contacte Directe | Agència Digital i Serveis d'Automatització SKIRION",
+    "contact_description": "Reserva la teva sessió de diagnòstic o contacta amb els nostres enginyers per WhatsApp o correu per activar agents digitals i serveis d'automatització.",
+    "contact_keywords": "contacte SKIRION, agència digital, agents digitals, serveis d'automatització, consultoria IA, telèfon whatsapp skirion"
+  },
   "launch": {
     "banner_title": "Obertura de SKIRION",
     "banner_text": "Estem seleccionant les empreses que implementaran els nostres sistemes. Cada projecte inclou una activació i un seguiment personalitzat, per això les implementacions es realitzaran de manera progressiva.",
@@ -32,225 +55,70 @@
     "diagnostic": "DIAGNÒSTIC"
   },
   "agents_page": {
-    "nav": "Agents IA",
+    "nav": "Sectors",
+    "badge": "ESPECIALITZACIÓ SECTORIAL",
     "hero": {
-      "title": "RECUPERA EL MARGE QUE ELS TEUS PROCESSOS ESTAN 'ROBANT' AL TEU NEGOCI",
-      "subtitle": "Necessites un sistema. Responem, filtrem i venem per tu 24/7 mentre tu recuperes el control.",
-      "cta": "Atura la pèrdua de beneficis ara"
+      "title": "SOLUCIONS D'ENGINYERIA I IA DISSENYADES PER AL TEU SECTOR",
+      "subtitle": "No creiem en solucions genèriques. Adaptem el nostre ecosistema tecnològic —agents autònoms 24/7, bessons digitals 3D i automatització de processos— per resoldre els colls d'ampolla específics del teu model de negoci.",
+      "cta": "Explorar Sectors"
     },
-    "problem": {
-      "title": "Cada consulta sense resposta és una oportunitat que s'escapa.",
-      "text": "El cervell del teu client decideix en 5 segons.\n\nCada segon d'espera redueix el seu desig de compra; busca una resposta immediata.\n\nÉs una qüestió d'optimització de sistemes.\nÉs un encert de sistema.\n\nI cada dia d'automatització és un dia que guanyes marge de benefici.",
-      "card_text": "El silenci és el verí més letal per a la facturació de la teva empresa.",
-      "cta": "Atura la pèrdua ara",
-      "reflection": "SISTEMATITZA O RECORDA ELS TEUS CLIENTS PERDUTS",
-      "stats": {
-        "decision": {
-          "value": "5 SEG",
-          "label": "TEMPS DE DECISIÓ"
-        },
-        "response": {
-          "value": "24/7",
-          "label": "RESPOSTA TOTAL"
-        },
-        "margin": {
-          "value": "0",
-          "label": "Marge per pèrdua d'atenció"
-        }
-      }
-    },
-    "definition": {
-      "title": "Un agent digital és molt més que un xat simpàtic.\nÉs un sistema de treball.",
-      "text": "Un agent digital és una eina que:\n• Respon les preguntes de sempre\n• Identifica i qualifica els clients veritables\n• Reserva visites o trucades al teu calendari\n• Envia la informació que et demanen al moment\n• Manté el contacte i fa seguiment automàtic\n• Reconnecta amb persones que havien perdut el contacte\n\nTot això mentre tu et dediques al que és important.\n\n24 hores al dia."
-    },
-    "types": {
-      "title": "Com et podem ajudar",
-      "ideal_for_label": "Ideal per a:",
-      "how_it_works_label": "Com funciona:",
-      "live_demo": "Exemple en viu",
+    "sectors_section": {
+      "title": "Els 3 Sectors On Generem Màxim Impacte",
+      "subtitle": "Descobreix les nostres solucions verticals amb pàgina d'especialització i arquitectura dedicada.",
       "items": [
         {
-          "id": "text",
-          "title": "Agent de text",
-          "ideal_for": "Web, WhatsApp i xarxes socials",
-          "how_it_works": "El client pregunta i l'agent respon clarament. Si veu que vol comprar, li demana les dades. Si tot encaixa, li reserva una cita directament.",
-          "result": "Menys feina per a tu i respostes al moment."
+          "id": "hotels",
+          "tag": "Hospitality & Allotjament",
+          "title": "Hotels, Resorts i Càmpings",
+          "path": "/sectors/hotels",
+          "pain": "Alta dependència de comissions d'OTAs (Booking/Airbnb) i recepció saturada atenent les mateixes preguntes sobre serveis, horaris o disponibilitat.",
+          "solution": "Bessons digitals i tours 3D Matterport que mostren el valor real de l'establiment combinats amb agents de reserva directa 24/7 per WhatsApp i web que tanquen reserves sense comissions.",
+          "metrics": "+25% de reserves directes i atenció multilingüe 24/7",
+          "cta": "Veure solució per a Hotels i Càmpings"
         },
         {
-          "id": "voice",
-          "title": "Agent de veu",
-          "ideal_for": "Trucades, confirmar cites i recordatoris",
-          "how_it_works": "Respon trucades, resol dubtes bàsics, reserva visites i confirma que el client vindrà abans que tu hagis de despenjar el telèfon.",
-          "result": "Atenció total a totes les teves trucades."
+          "id": "real_estate",
+          "tag": "Real Estate & Rústic",
+          "title": "Immobiliàries i Cases Rurals",
+          "path": "/sectors/real-estate",
+          "pain": "Pèrdua de temps en visites físiques amb curiosos no qualificats i atenció comercial interrompuda fora d'horari d'oficina.",
+          "solution": "Recorreguts virtuals 3D interactius que filtren als compradors abans de la visita física i agents IA que qualifiquen pressupost i interès en temps real.",
+          "metrics": "Estalvi del 70% del temps comercial i visites 100% qualificades",
+          "cta": "Veure solució per a Immobiliàries"
         },
         {
-          "id": "followup",
-          "title": "Agent de seguiment",
-          "ideal_for": "Optimització de pressupostos i seguiment de contactes",
-          "how_it_works": "Recorda als clients que tenen un pressupost pendent, reprèn el contacte amb clients potencials i detecta qui encara està interessat.",
-          "result": "Més vendes sense haver de buscar més clients."
-        },
-        {
-          "id": "avatar",
-          "title": "AVATAR",
-          "ideal_for": "Explicar serveis i mostrar productes",
-          "how_it_works": "Una persona digital que parla i explica el que fas, donant més confiança i una imatge més professional.",
-          "result": "Confiança i bona imatge."
+          "id": "clinics",
+          "tag": "Salut & Benestar",
+          "title": "Clíniques Privades i Salut",
+          "path": "/sectors/clinics",
+          "pain": "Trucades perdudes en hores punta, dubtes de pacients sobre tractaments i absentisme a cites que perjudica la facturació.",
+          "solution": "Agent clínic multicanal (veu telefònica i WhatsApp) que atén 24/7, resol dubtes pre-tractament, gestiona l'agenda mèdica i envia recordatoris automàtics.",
+          "metrics": "-80% d'absències i atenció mèdica immediata 24/7",
+          "cta": "Veure solució per a Clíniques"
         }
       ]
     },
-    "sectors": {
-      "badge": "🎯 SECTORS D'IMPACTE",
-      "title": "A qui ajudem",
-      "items": [
-        {
-          "title": "Clíniques Estètiques",
-          "points": [
-            "Reserva de cites 24/7",
-            "Resposta a dubtes de tractaments",
-            "Seguiment post-tractament",
-            "Promocions personalitzades"
-          ],
-          "result": "Més conversions de consultes a cites."
-        },
-        {
-          "title": "Dentistes",
-          "points": [
-            "Recordatoris de cites",
-            "Confirmació automàtica",
-            "Gestió de llista d'espera",
-            "Informació de preus"
-          ],
-          "result": "Reducció dràstica d'absències."
-        },
-        {
-          "title": "Immobiliàries",
-          "points": [
-            "Qualificació de leads",
-            "Agenda de visites",
-            "Enviament de fitxes tècniques",
-            "Captació de propietaris"
-          ],
-          "result": "Visites més productives."
-        },
-        {
-          "title": "Formació",
-          "points": [
-            "Informació de cursos",
-            "Inscripcions automàtiques",
-            "Resolució de dubtes FAQ",
-            "Seguiment d'interessats"
-          ],
-          "result": "Augment de matriculacions."
-        },
-        {
-          "title": "Gimnasos",
-          "points": [
-            "Reserva de classes",
-            "Gestió de quotes",
-            "Recuperació de baixes",
-            "Atenció a nous socis"
-          ],
-          "result": "Millor retenció de socis."
-        },
-        {
-          "title": "Clíniques de Salut",
-          "points": [
-            "Triatge de pacients",
-            "Gestió d'agendes mèdiques",
-            "Entrega de resultats",
-            "Recordatoris de medicació"
-          ],
-          "result": "Eficiència operativa total."
-        },
-        {
-          "title": "Reformes",
-          "points": [
-            "Recollida de requeriments",
-            "Pressupostos preliminars",
-            "Seguiment d'obres",
-            "Gestió de proveïdors"
-          ],
-          "result": "Més pressupostos tancats."
-        },
-        {
-          "title": "Assegurances",
-          "points": [
-            "Cotització de pòlisses",
-            "Gestió de sinistres",
-            "Renovacions automàtiques",
-            "Atenció al client"
-          ],
-          "result": "Atenció 24/7 sense costos fixos."
-        },
-        {
-          "title": "Automoció",
-          "points": [
-            "Cita prèvia taller",
-            "Stock de vehicles",
-            "Valoració de cotxes",
-            "Seguiment de revisions"
-          ],
-          "result": "Taller sempre ple i organitzat."
-        },
-        {
-          "title": "E-commerce",
-          "points": [
-            "Suport en la compra",
-            "Estat de les comandes",
-            "Gestió de devolucions",
-            "Cross-selling intel·ligent"
-          ],
-          "result": "Vendes en pilot automàtic."
-        }
-      ]
+    "other_sectors": {
+      "title": "El teu negoci pertany a un altre sector?",
+      "desc": "El nostre nucli d'automatització, agents digitals i enginyeria web s'adapta a despatxos professionals, concessions, e-commerce, acadèmies i empreses de serveis B2B.",
+      "cta": "Demanar estudi a mida"
     },
-    "process": {
-      "title": "Instal·lem sistema.",
-      "step_label": "Pas",
-      "steps": [
-        {
-          "title": "Diagnòstic",
-          "desc": "Analitzem on es perden oportunitats."
-        },
-        {
-          "title": "Disseny",
-          "desc": "Definim què ha de fer l’agent exactament."
-        },
-        {
-          "title": "Implementació",
-          "desc": "L’activem a la web, telèfon o sistema intern."
-        },
-        {
-          "title": "Ajust",
-          "desc": "Mesurem resultats i ajustem missatges."
-        }
-      ],
-      "footer": "Tot això en 30 dies."
-    },
-    "real_results": {
-      "title": "Resultats de veritat",
-      "intro": "Quan poses un agent digital, el teu negoci canvia:",
-      "stats": {
-        "response_time": "Temps de resposta",
-        "conversion": "Vendes i cites",
-        "availability": "Sempre obert",
-        "human_errors": "Precisió total"
-      },
-      "items": [
-        "Resposta en menys d’1 minut",
-        "Més cites reservades",
-        "Més seguiment automàtic",
-        "Optimitza el teu temps",
-        "Més control de les teves vendes"
-      ],
-      "footer": "Posem ordre per augmentar beneficis."
+    "connectors": {
+      "services_title": "¿Vols veure el catàleg complet de serveis?",
+      "services_desc": "Descobreix els nostres serveis d'agents autònoms, automatització de processos, disseny web GEO i produccions 3D.",
+      "services_cta": "Veure Què Fem",
+      "method_title": "Com és el procés d'activació?",
+      "method_desc": "Coneix el nostre mètode de treball estructurat en 30 dies.",
+      "method_cta": "Veure Plans i Mètode",
+      "audit_title": "Avalua el teu negoci gratis",
+      "audit_desc": "Descobreix els punts de fuga del teu negoci amb el nostre checklist de diagnòstic.",
+      "audit_cta": "Fes el Diagnòstic"
     },
     "final_cta": {
-      "title": "Si vols saber si el teu negoci necessita un agent digital, comencem per aquí:",
-      "button1": "Fer diagnòstic gratuït (2 minuts)",
-      "direct_title": "O si prefereixes anar directe:",
-      "button2": "Reserva la teva plaça"
+      "title": "PREPARAT PER ESCALAR LA RENDIBILITAT DEL TEU SECTOR?",
+      "button1": "Sol·licitar Diagnòstic",
+      "direct_title": "O PARLA DIRECTAMENT AMB EL NOSTRE EQUIP",
+      "button2": "Contactar per Correu"
     }
   },
   "hero": {
@@ -549,10 +417,47 @@
   },
   "services": {
     "title": "Què fem?",
-    "subtitle": "Servei d'agència digital especialitzat en agents digitals, serveis d'automatització amb IA i disseny web d'alta conversió.",
+    "subtitle": "Servei d'agència digital especialitzat en agents digitals 24/7, automatització de processos i infraestructura web d'alta conversió.",
     "items": {
+      "agents": {
+        "title": "Agents Digitals Autònoms (Veu i Text 24/7)",
+        "desc": "Implementem agents d'intel·ligència artificial que atenen els teus clients per WhatsApp, telèfon i web sense descans. Filtren i qualifiquen leads en temps real, gestionen cites i agendes, i tanquen vendes sense temps d'espera ni pèrdues d'oportunitats.",
+        "features": [
+          "Atenció multicanal 24/7 (WhatsApp, Web i Veu telefònica)",
+          "Filtratge i qualificació làser de clients potencials",
+          "Agendament i sincronització de calendaris en temps real",
+          "Respostes precises entrenades amb el coneixement del teu negoci",
+          "Escalabilitat total sense necessitat d'ampliar plantilla"
+        ],
+        "cta": "Explorar Agents Digitals"
+      },
+      "automation": {
+        "title": "Automatització de Processos i Sistemes",
+        "desc": "Connectem i sincronitzem el teu CRM, ERP, bases de dades i plataformes operatives per eliminar tasques manuals repetitives. Creem arquitectures fiables on la informació flueix entre departaments de manera automàtica, reduint costos i errors a zero.",
+        "features": [
+          "Sincronització bidireccional CRM, ERP i bases de dades",
+          "Workflows operatius i gestió documental intel·ligent",
+          "Facturació, cobraments i alertes internes en temps real",
+          "Eliminació del 80% del treball administratiu repetitiu",
+          "Informes i panells de control d'eficiència automàtics"
+        ],
+        "cta": "Automatitzar el meu negoci"
+      },
+      "web_geo_audit": {
+        "title": "Disseny Web d'Alta Conversió, GEO & Auditoria",
+        "desc": "Oferim el paquet integral per construir la teva infraestructura digital: dissenyem webs ràpides i persuasives, les optimitzem per a motors de cerca generatius (GEO: ChatGPT, Claude, Perplexity i Gemini) i realitzem una auditoria d'eficiència per erradicar qualsevol fuga de diners i temps.",
+        "features": [
+          "Disseny i desenvolupament web d'alta velocitat i conversió",
+          "Optimització semàntica GEO (estàndards llms.txt i Schema)",
+          "Posicionament com a referent recomanat per IA generatives",
+          "Auditoria d'eficiència i detecció de colls d'ampolla",
+          "Arquitectura de continguts per vertical i FAQ intel·ligents",
+          "Seguiment continu de visibilitat i mencions en IA"
+        ],
+        "cta": "Sol·licitar web i auditoria"
+      },
       "productions3d": {
-        "title": "Produccions en 3D",
+        "title": "Produccions en 3D i Bessons Digitals",
         "desc": "Digitalitzem els teus productes i espais amb tecnologia 3D de darrera generació. Creem showrooms digitals, recorreguts virtuals (Matterport) i bessons digitals interactius perquè els teus clients puguin explorar i comprar 24/7 de forma 100% immersiva.",
         "features": [
           "Recorreguts virtuals Matterport d'alta precisió",
@@ -562,67 +467,16 @@
         ],
         "cta": "Vull digitalitzar el meu espai en 3D"
       },
-      "web": {
-        "title": "Disseny de pàgines web",
-        "desc": "La teva web hauria de generar clients cada dia. A SKIRION creem webs pensades per captar, filtrar i convertir clients. Fem que la IA entengui el teu negoci i el recomani.",
-        "features": [
-          "Auditoria GEO / AI Visibility",
-          "Reescriptura de pàgines perquè les IA les entenguin",
-          "Estructura de preguntes i respostes",
-          "Dades estructurades Schema",
-          "Pàgines per vertical",
-          "Fitxes d’autoritat",
-          "FAQ intel·ligents",
-          "Comparatives i casos d’ús",
-          "Llms.txt",
-          "Seguiment de mencions en IA"
-        ],
-        "cta": "Vull veure com seria la meva web"
-      },
-      "geo": {
-        "title": "GEO / AI Visibility",
-        "desc": "Optimitzem la teva semàntica, dades estructurades Schema i referències Markdown (llms.txt) perquè les IA generatives com ChatGPT, Claude o Perplexity et recomanin com a referent.",
-        "features": [
-          "Auditoria GEO i anàlisi de mencions en IA",
-          "Optimització semàntica per a motors de cerca generatius",
-          "Implementació de l'estàndard llms.txt i llms-full.txt",
-          "Estructuració de dades Schema.org avançades",
-          "FAQ de precisió i comparatives adaptades per a LLMs"
-        ],
-        "cta": "Optimitzar el meu negoci per a IA"
-      },
-      "audit": {
-        "title": "Auditoria d'Eficiència",
-        "desc": "Detectem fugues de diners i temps en els teus processos actuals per aplicar solucions immediates.",
-        "features": [
-          "Mapatge de processos",
-          "Detecció de colls d'ampolla",
-          "Càlcul de ROI d'automatització",
-          "Pla d'acció pas a pas"
-        ],
-        "cta": "Activar el meu pla"
-      },
-      "automation": {
-        "title": "Serveis d'Automatització",
-        "desc": "Construïm serveis d'automatització que treballen per tu 24/7, integrant CRM, bases de dades i fluxos de vendes per eliminar tasques manuals repetitives.",
-        "features": [
-          "Integració bidireccional CRM i WhatsApp",
-          "Atenció al client i agents 24/7",
-          "Gestió documental intel·ligent",
-          "Workflows automàtics de venda"
-        ],
-        "cta": "Activar el meu pla"
-      },
       "content": {
-        "title": "Creació de contingut",
-        "desc": "Escalem la teva presència digital amb producció massiva de contingut d'alt impacte.",
+        "title": "Motor de Creació de Contingut",
+        "desc": "Escalem la teva presència digital amb sistemes de producció massiva de contingut audiovisual d'alt impacte per a xarxes socials i plataformes digitals.",
         "features": [
-          "Guionització amb IA",
-          "Edició accelerada",
-          "Distribució multicanal",
-          "Anàlisi de rendiment"
+          "Guionització estratègica amb IA",
+          "Edició accelerada i adaptació multiformat",
+          "Distribució multicanal programada",
+          "Anàlisi de rendiment i conversió d'audiència"
         ],
-        "cta": "Activar el meu pla"
+        "cta": "Activar motor de continguts"
       }
     },
     "cta": "Activar el meu pla",
@@ -791,7 +645,7 @@
     "intro_title": "Comencem el canvi",
     "intro_text": "Si busques optimitzar costos, escalar la teva producció de contingut o simplement entendre com la IA pot ajudar-te, som aquí.",
     "calendar_title": "Reserva la teva plaça",
-    "calendar_subtitle": "Deixa'ns el teu contacte i t'escriurem el més aviat possible amb una proposta de data i hora",
+    "calendar_subtitle": "Agenda directament dia i hora a Google Calendar",
     "whatsapp_title": "WhatsApp Directe",
     "whatsapp_subtitle": "Resposta ràpida per a dubtes concrets",
     "whatsapp_message": "Hola, estic interessat a millorar la meva empresa amb SKIRION.",
@@ -1275,9 +1129,9 @@
   },
   "home_v2": {
     "hero": {
-      "badge": "L'era de la IA ja és aquí",
-      "title": "Dissenyem l'estructura que la teva empresa necessita per respondre més ràpid, tancar més vendes i perdre menys temps.",
-      "subtitle": "Agència digital especialitzada en agents digitals 24/7 i serveis d'automatització de processos per transformar tasques manuals en benefici net mesurable",
+      "badge": "Agència Digital d'IA & Automatització",
+      "title": "Agència Digital d'Agents Digitals i Serveis d'Automatització amb IA",
+      "subtitle": "Dissenyem l'estructura tecnològica que la teva empresa necessita: agents digitals autònoms de veu i text 24/7, serveis d'automatització de processos i webs d'alta conversió per respondre més ràpid, tancar més vendes i transformar tasques manuals en benefici net mesurable.",
       "cta1": "Analitza el teu cas",
       "cta2": "Parla amb un expert"
     },

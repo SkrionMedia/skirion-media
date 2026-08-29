@@ -159,9 +159,9 @@ const Checklist: React.FC = () => {
       className="min-h-[calc(100vh-210px)] pt-4 md:pt-8 pb-8 md:pb-12 px-6 bg-brand-surface text-white"
     >
       <SEO 
-        title="Diagnóstico de Fugas de Conversión y Automatización Comercial"
-        description="Evalúa en 2 minutos los puntos críticos donde tu negocio pierde clientes por falta de agentes digitales y servicios de automatización de procesos."
-        keywords="diagnóstico fugas conversión, auditoría procesos, agentes digitales, servicios automatización, servicio de agencia digital, optimización ventas, SKIRION"
+        title={t('seo.checklist_title')}
+        description={t('seo.checklist_description')}
+        keywords={t('seo.checklist_keywords')}
         path="/checklist"
       />
       <div className="max-w-4xl mx-auto">

@@ -500,7 +500,7 @@ const SectorsDetail: React.FC = () => {
           "@id": "https://skirionmedia.com/#organization",
           "name": "SKIRION Media Group",
           "url": "https://skirionmedia.com",
-          "logo": "https://skirionmedia.com/logo.png",
+          "logo": "https://skirionmedia.com/logok.png",
           "telephone": "+34644869615",
           "email": "info@skirionmedia.com",
           "address": {

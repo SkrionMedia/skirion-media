@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 import SEO from '../components/SEO';
@@ -152,9 +152,9 @@ const Home: React.FC = () => {
       className="bg-black text-white"
     >
       <SEO 
-        title="Servicio de Agencia Digital, Agentes Digitales y Servicios Automatización con IA"
-        description="Agencia digital especializada en agentes digitales de voz y texto 24/7, servicios de automatización de procesos y CRM, diseño web de alta conversión y posicionamiento GEO para empresas."
-        keywords="servicio de agencia digital, agentes digitales, servicios automatización, agencia digital IA, automatización de procesos, agentes virtuales, optimización GEO, generative engine optimization, webs alta conversión, digitalización 3D Matterport, SKIRION"
+        title={t('seo.home_title')}
+        description={t('seo.home_description')}
+        keywords={t('seo.home_keywords')}
         path="/"
         schema={homeFaqSchema}
       />
@@ -190,11 +190,8 @@ const Home: React.FC = () => {
             animate="visible"
             variants={containerVariants}
           >
-            <motion.h1 
-              variants={itemVariants} 
-              className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mt-4 md:mt-8 mb-6 md:mb-8 uppercase tracking-tight leading-[1.1] text-white break-words relative overflow-visible max-w-5xl mx-auto text-center"
-            >
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-4xl h-full flex items-center justify-center opacity-[0.08] pointer-events-none z-[-1]">
+            <div className="relative max-w-5xl mx-auto">
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-4xl h-full flex items-center justify-center opacity-[0.08] pointer-events-none z-0">
                 <img 
                   src="/logok.png" 
                   alt="" 
@@ -202,43 +199,48 @@ const Home: React.FC = () => {
                   referrerPolicy="no-referrer"
                 />
               </div>
-              {typeof t('home_v2.hero.title', { returnObjects: true }) === 'string' ? (
-                <span className="block drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">
-                  {t('home_v2.hero.title')}
-                </span>
-              ) : (
-                <div className="flex flex-col items-center relative z-10">
-                  <span className="block drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">{t('home_v2.hero.title.l1')}</span>
-                  <span className="block drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">{t('home_v2.hero.title.l2')}</span>
-                  <span className="text-brand-primary block drop-shadow-[0_0_50px_rgba(0,82,255,0.3)]">{t('home_v2.hero.title.l3')}</span>
-                  <span className="text-brand-primary block drop-shadow-[0_0_50px_rgba(0,82,255,0.3)]">{t('home_v2.hero.title.l4')}</span>
-                  <span className="block mt-2 md:mt-4 drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">{t('home_v2.hero.title.l5')}</span>
-                  <span className="block drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">{t('home_v2.hero.title.l6')}</span>
-                  <span className="block drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">{t('home_v2.hero.title.l7')}</span>
-                  <span className="block drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">{t('home_v2.hero.title.l8')}</span>
-                </div>
-              )}
-            </motion.h1>
+
+              <motion.h1 
+                variants={itemVariants} 
+                className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mt-4 md:mt-8 mb-6 md:mb-8 uppercase tracking-tight leading-[1.1] text-white break-words relative z-10 text-center"
+              >
+                {typeof t('home_v2.hero.title', { returnObjects: true }) === 'string' ? (
+                  <span className="block drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">
+                    {t('home_v2.hero.title')}
+                  </span>
+                ) : (
+                  <span className="flex flex-col items-center">
+                    <span className="block drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">{t('home_v2.hero.title.l1')}</span>
+                    <span className="block drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">{t('home_v2.hero.title.l2')}</span>
+                    <span className="text-brand-primary block drop-shadow-[0_0_50px_rgba(0,82,255,0.3)]">{t('home_v2.hero.title.l3')}</span>
+                    <span className="text-brand-primary block drop-shadow-[0_0_50px_rgba(0,82,255,0.3)]">{t('home_v2.hero.title.l4')}</span>
+                    <span className="block mt-2 md:mt-4 drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">{t('home_v2.hero.title.l5')}</span>
+                    <span className="block drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">{t('home_v2.hero.title.l6')}</span>
+                    <span className="block drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">{t('home_v2.hero.title.l7')}</span>
+                    <span className="block drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">{t('home_v2.hero.title.l8')}</span>
+                  </span>
+                )}
+              </motion.h1>
+            </div>
 
             <motion.p variants={itemVariants} className="text-base sm:text-lg md:text-xl text-gray-400 font-light mb-8 md:mb-12 max-w-3xl mx-auto leading-relaxed tracking-tight px-4 text-center">
               {t('home_v2.hero.subtitle')}
             </motion.p>
 
-            {/* LanguageHoverVideo section removed temporarily as requested */}
-
-            <motion.div variants={itemVariants} className="flex flex-col sm:flex-row items-center justify-center gap-6">
-              <button 
-                onClick={() => navigate('/checklist')}
-                className="group w-full sm:w-auto px-12 py-7 bg-brand-primary text-black font-black rounded-full hover:bg-white transition-all duration-500 text-sm uppercase tracking-[0.3em] flex items-center justify-center gap-3 shadow-[0_0_50px_-10px_rgba(0,82,255,0.5)] active:scale-95"
+            <motion.div variants={itemVariants} className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 w-full max-w-md sm:max-w-none mx-auto">
+              <Link 
+                to="/servicios"
+                className="group w-full sm:w-auto px-6 sm:px-10 md:px-12 py-4 sm:py-5 md:py-6 bg-brand-primary text-black font-black rounded-full hover:bg-white transition-all duration-500 text-xs sm:text-sm uppercase tracking-[0.18em] sm:tracking-[0.3em] flex items-center justify-center gap-3 shadow-[0_0_50px_-10px_rgba(0,82,255,0.5)] active:scale-95 cursor-pointer"
               >
-                {t('home_v2.hero.cta1')} <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
-              </button>
-              <button 
-                onClick={() => navigate('/contacto')}
-                className="w-full sm:w-auto px-12 py-7 bg-white/5 border border-white/10 text-white font-black rounded-full hover:bg-white/10 transition-all text-sm uppercase tracking-[0.3em] flex items-center justify-center gap-3 active:scale-95"
+                <span>{t('home_v2.hero.cta1')}</span>
+                <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform shrink-0" />
+              </Link>
+              <Link 
+                to="/contacto"
+                className="w-full sm:w-auto px-6 sm:px-10 md:px-12 py-4 sm:py-5 md:py-6 bg-white/5 border border-white/10 text-white font-black rounded-full hover:bg-white/10 transition-all text-xs sm:text-sm uppercase tracking-[0.18em] sm:tracking-[0.3em] flex items-center justify-center gap-3 active:scale-95 cursor-pointer"
               >
-                {t('home_v2.hero.cta2')}
-              </button>
+                <span>{t('home_v2.hero.cta2')}</span>
+              </Link>
             </motion.div>
           </motion.div>
         </div>

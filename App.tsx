@@ -1,17 +1,27 @@
 
-import React, { useEffect } from 'react';
+import React, { useEffect, Suspense, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import Layout from './components/Layout';
-import Home from './pages/Home';
-import Services from './pages/Services';
-import Resources from './pages/Resources';
-import Contact from './pages/Contact';
-import Checklist from './pages/Checklist';
-import Agents from './pages/Agents';
-import Plans from './pages/Plans';
-import AutomationGuide from './pages/AutomationGuide';
-import Masterclass from './pages/Masterclass';
-import SectorsDetail from './pages/SectorsDetail';
+
+// Lazy-loaded pages for optimal page load speed & code splitting
+const Home = lazy(() => import('./pages/Home'));
+const Services = lazy(() => import('./pages/Services'));
+const Resources = lazy(() => import('./pages/Resources'));
+const Contact = lazy(() => import('./pages/Contact'));
+const Checklist = lazy(() => import('./pages/Checklist'));
+const Agents = lazy(() => import('./pages/Agents'));
+const Plans = lazy(() => import('./pages/Plans'));
+const AutomationGuide = lazy(() => import('./pages/AutomationGuide'));
+const Masterclass = lazy(() => import('./pages/Masterclass'));
+const SectorsDetail = lazy(() => import('./pages/SectorsDetail'));
+
+function PageLoader() {
+  return (
+    <div className="min-h-[60vh] flex items-center justify-center">
+      <div className="w-8 h-8 rounded-full border-2 border-brand-primary/20 border-t-brand-primary animate-spin" />
+    </div>
+  );
+}
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
@@ -38,28 +48,32 @@ function App() {
     <Router>
       <ScrollToTop />
       <Layout>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/servicios" element={<Services />} />
-          <Route path="/serveis" element={<Services />} />
-          <Route path="/services" element={<Services />} />
-          <Route path="/recursos" element={<Resources />} />
-          <Route path="/resources" element={<Resources />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/contacto" element={<Contact />} />
-          <Route path="/contacte" element={<Contact />} />
-          <Route path="/checklist" element={<Checklist />} />
-          <Route path="/diagnostic" element={<Checklist />} />
-          <Route path="/diagnostico" element={<Checklist />} />
-          <Route path="/agentes-digitales" element={<Agents />} />
-          <Route path="/agents-digitals" element={<Agents />} />
-          <Route path="/sectors/:sectorId" element={<SectorsDetail />} />
-          <Route path="/sectores/:sectorId" element={<SectorsDetail />} />
-          <Route path="/planes" element={<Plans />} />
-          <Route path="/plans" element={<Plans />} />
-          <Route path="/recursos/guia-automatizacion" element={<AutomationGuide />} />
-          <Route path="/recursos/masterclass-content-engine" element={<Masterclass />} />
-        </Routes>
+        <Suspense fallback={<PageLoader />}>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/servicios" element={<Services />} />
+            <Route path="/serveis" element={<Services />} />
+            <Route path="/services" element={<Services />} />
+            <Route path="/recursos" element={<Resources />} />
+            <Route path="/resources" element={<Resources />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/contacto" element={<Contact />} />
+            <Route path="/contacte" element={<Contact />} />
+            <Route path="/checklist" element={<Checklist />} />
+            <Route path="/diagnostic" element={<Checklist />} />
+            <Route path="/diagnostico" element={<Checklist />} />
+            <Route path="/agentes-digitales" element={<Agents />} />
+            <Route path="/agents-digitals" element={<Agents />} />
+            <Route path="/sectors" element={<Agents />} />
+            <Route path="/sectores" element={<Agents />} />
+            <Route path="/sectors/:sectorId" element={<SectorsDetail />} />
+            <Route path="/sectores/:sectorId" element={<SectorsDetail />} />
+            <Route path="/planes" element={<Plans />} />
+            <Route path="/plans" element={<Plans />} />
+            <Route path="/recursos/guia-automatizacion" element={<AutomationGuide />} />
+            <Route path="/recursos/masterclass-content-engine" element={<Masterclass />} />
+          </Routes>
+        </Suspense>
       </Layout>
     </Router>
   );

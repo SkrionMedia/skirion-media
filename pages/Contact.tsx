@@ -93,9 +93,9 @@ const Contact: React.FC = () => {
       className="space-y-0 text-white"
     >
       <SEO 
-        title="Contacto y Diagnóstico de Automatización con IA"
-        description="Solicita información sobre nuestro servicio de agencia digital, agentes digitales y servicios de automatización de procesos. Contacta directamente con el equipo de SKIRION."
-        keywords="contacto SKIRION, servicio de agencia digital, agentes digitales, servicios automatización, consultoría IA, diagnóstico comercial empresas"
+        title={t('seo.contact_title')}
+        description={t('seo.contact_description')}
+        keywords={t('seo.contact_keywords')}
         path="/contacto"
         schema={[contactSchema, faqSchema]}
       />
@@ -154,21 +154,23 @@ const Contact: React.FC = () => {
         
         <div className="max-w-7xl mx-auto relative z-10 text-center">
           <div className="space-y-4 md:space-y-6">
-            <motion.h1 
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight uppercase leading-[1.1] mb-4 md:mb-6 text-gradient relative inline-block break-words max-w-4xl mx-auto text-center"
-            >
+            <div className="relative inline-block max-w-4xl mx-auto text-center">
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[140%] opacity-[0.06] pointer-events-none">
                 <img 
-                  src="/logo.png" 
+                  src="/logok.png" 
                   alt="" 
                   className="w-full h-full object-contain"
                   referrerPolicy="no-referrer"
                 />
               </div>
-              <span className="relative z-10">{t('contact.title')}</span>
-            </motion.h1>
+              <motion.h1 
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight uppercase leading-[1.1] mb-4 md:mb-6 text-gradient relative z-10 break-words"
+              >
+                {t('contact.title')}
+              </motion.h1>
+            </div>
             <motion.p 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -193,41 +195,41 @@ const Contact: React.FC = () => {
                 </p>
               </div>
 
-              <div className="space-y-6 md:space-y-8">
+              <div className="space-y-4 sm:space-y-6 md:space-y-8">
                 <button 
                   onClick={() => setIsBookModalOpen(true)}
-                  className="w-full flex items-center gap-6 md:gap-8 p-8 md:p-12 glass-card-light rounded-[3rem] border border-white/5 hover:border-brand-primary/30 transition-all duration-500 group shadow-sm hover:shadow-xl text-left cursor-pointer"
+                  className="w-full flex items-center gap-4 sm:gap-6 md:gap-8 p-5 sm:p-8 md:p-12 glass-card-light rounded-2xl sm:rounded-[3rem] border border-white/5 hover:border-brand-primary/30 transition-all duration-500 group shadow-sm hover:shadow-xl text-left cursor-pointer"
                 >
-                  <div className="w-16 h-16 md:w-20 md:h-20 bg-brand-primary/5 rounded-[2rem] flex items-center justify-center text-brand-primary group-hover:scale-110 transition-transform duration-500">
-                    <Calendar size={28} />
+                  <div className="w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 bg-brand-primary/5 rounded-xl sm:rounded-[2rem] flex items-center justify-center text-brand-primary group-hover:scale-110 transition-transform duration-500 shrink-0">
+                    <Calendar className="w-5 h-5 sm:w-7 sm:h-7" />
                   </div>
-                  <div className="space-y-1 md:space-y-2">
-                    <div className="text-xl md:text-2xl font-black text-white uppercase tracking-tighter">{t('contact.calendar_title')}</div>
-                    <div className="text-sm md:text-base text-gray-500 font-black uppercase tracking-widest">{t('contact.calendar_subtitle')}</div>
+                  <div className="space-y-1 md:space-y-2 min-w-0 flex-1">
+                    <div className="text-base sm:text-xl md:text-2xl font-black text-white uppercase tracking-tighter truncate">{t('contact.calendar_title')}</div>
+                    <div className="text-xs sm:text-sm md:text-base text-gray-500 font-black uppercase tracking-widest">{t('contact.calendar_subtitle')}</div>
                   </div>
-                  <ArrowRight className="ml-auto text-gray-300 group-hover:text-brand-primary group-hover:translate-x-2 transition-all" />
+                  <ArrowRight className="ml-auto text-gray-300 group-hover:text-brand-primary group-hover:translate-x-2 transition-all shrink-0" />
                 </button>
 
-                <a href={`https://wa.me/34644869615?text=${encodeURIComponent(t('contact.whatsapp_message'))}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-6 md:gap-8 p-8 md:p-12 glass-card-light rounded-[3rem] border border-white/5 hover:border-brand-secondary/30 transition-all duration-500 group shadow-sm hover:shadow-xl">
-                  <div className="w-16 h-16 md:w-20 md:h-20 bg-brand-secondary/5 rounded-[2rem] flex items-center justify-center text-brand-secondary group-hover:scale-110 transition-transform duration-500">
-                    <MessageSquare size={28} />
+                <a href={`https://wa.me/34644869615?text=${encodeURIComponent(t('contact.whatsapp_message'))}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 sm:gap-6 md:gap-8 p-5 sm:p-8 md:p-12 glass-card-light rounded-2xl sm:rounded-[3rem] border border-white/5 hover:border-brand-secondary/30 transition-all duration-500 group shadow-sm hover:shadow-xl">
+                  <div className="w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 bg-brand-secondary/5 rounded-xl sm:rounded-[2rem] flex items-center justify-center text-brand-secondary group-hover:scale-110 transition-transform duration-500 shrink-0">
+                    <MessageSquare className="w-5 h-5 sm:w-7 sm:h-7" />
                   </div>
-                  <div className="space-y-1 md:space-y-2">
-                    <div className="text-xl md:text-2xl font-black text-white uppercase tracking-tighter">{t('contact.whatsapp_title')}</div>
-                    <div className="text-sm md:text-base text-gray-500 font-black uppercase tracking-widest">{t('contact.whatsapp_subtitle')}</div>
+                  <div className="space-y-1 md:space-y-2 min-w-0 flex-1">
+                    <div className="text-base sm:text-xl md:text-2xl font-black text-white uppercase tracking-tighter truncate">{t('contact.whatsapp_title')}</div>
+                    <div className="text-xs sm:text-sm md:text-base text-gray-500 font-black uppercase tracking-widest">{t('contact.whatsapp_subtitle')}</div>
                   </div>
-                  <ArrowRight className="ml-auto text-gray-300 group-hover:text-brand-secondary group-hover:translate-x-2 transition-all" />
+                  <ArrowRight className="ml-auto text-gray-300 group-hover:text-brand-secondary group-hover:translate-x-2 transition-all shrink-0" />
                 </a>
 
-                <a href="mailto:info@skirionmedia.com" className="flex items-center gap-6 md:gap-8 p-8 md:p-12 glass-card-light rounded-[3rem] border border-white/5 hover:border-brand-primary/30 transition-all duration-500 group shadow-sm hover:shadow-xl">
-                  <div className="w-16 h-16 md:w-20 md:h-20 bg-white/5 rounded-[2rem] flex items-center justify-center text-gray-400 group-hover:scale-110 transition-transform duration-500">
-                    <Mail size={28} />
+                <a href="mailto:info@skirionmedia.com" className="flex items-center gap-4 sm:gap-6 md:gap-8 p-5 sm:p-8 md:p-12 glass-card-light rounded-2xl sm:rounded-[3rem] border border-white/5 hover:border-brand-primary/30 transition-all duration-500 group shadow-sm hover:shadow-xl">
+                  <div className="w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 bg-white/5 rounded-xl sm:rounded-[2rem] flex items-center justify-center text-gray-400 group-hover:scale-110 transition-transform duration-500 shrink-0">
+                    <Mail className="w-5 h-5 sm:w-7 sm:h-7" />
                   </div>
-                  <div className="space-y-1 md:space-y-2">
-                    <div className="text-xl md:text-2xl font-black text-white uppercase tracking-tighter text-gradient break-words">info@skirionmedia.com</div>
-                    <div className="text-sm md:text-base text-gray-500 font-black uppercase tracking-widest">{t('contact.email_subtitle')}</div>
+                  <div className="space-y-1 md:space-y-2 min-w-0 flex-1">
+                    <div className="text-sm sm:text-xl md:text-2xl font-black text-white uppercase tracking-tighter text-gradient break-all sm:break-normal">{t('footer.email', 'info@skirionmedia.com')}</div>
+                    <div className="text-xs sm:text-sm md:text-base text-gray-500 font-black uppercase tracking-widest">{t('contact.email_subtitle')}</div>
                   </div>
-                  <ArrowRight className="ml-auto text-gray-300 group-hover:text-brand-primary group-hover:translate-x-2 transition-all" />
+                  <ArrowRight className="ml-auto text-gray-300 group-hover:text-brand-primary group-hover:translate-x-2 transition-all shrink-0" />
                 </a>
               </div>
             </div>

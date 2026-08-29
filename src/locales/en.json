@@ -1,4 +1,27 @@
 {
+  "seo": {
+    "home_title": "Digital Agency | AI Digital Agents & Business Automation Services",
+    "home_description": "Digital agency specialized in 24/7 autonomous voice & text AI agents, business process automation services, high-conversion web engineering, and GEO search optimization.",
+    "home_keywords": "digital agency, AI agents, automation services, business process automation, 24/7 voice agents, GEO optimization, Matterport 3D, SKIRION",
+    "services_title": "Digital Agency Services: 24/7 AI Agents, Process Automation & GEO Web",
+    "services_description": "Discover our digital agency services: 24/7 autonomous voice and text AI agents, CRM business automation services, GEO web development, and Matterport 3D digital twins.",
+    "services_keywords": "digital agency services, automation services, AI agents, business process automation, GEO optimization, high conversion web, Matterport 3D, SKIRION",
+    "sectors_title": "Specialized Sectors: Hotels, Real Estate & Private Clinics",
+    "sectors_description": "Tailored AI digital agents and business automation services for hotels & resorts, real estate agencies, and private healthcare clinics.",
+    "sectors_keywords": "AI sectors, hotels campings AI, real estate 3D tours, private clinics WhatsApp AI, sectorial digital agents, SKIRION",
+    "plans_title": "How We Do It: 30-Day Sprint Method, AI Agents & Automation Services",
+    "plans_description": "Explore our 30-day digital agency deployment method: activate AI digital agents, business process automation workflows, and continuous consulting.",
+    "plans_keywords": "30-day sprint method, digital agency, AI agents, automation services, enterprise AI deployment, SKIRION",
+    "checklist_title": "Free Diagnostic: Conversion Leaks & Business Automation Audit",
+    "checklist_description": "Assess in 2 minutes how AI digital agents and process automation services eliminate manual tasks and scale your business sales.",
+    "checklist_keywords": "free diagnostic, conversion leaks, process audit, AI digital agents, automation services, digital agency, SKIRION",
+    "resources_title": "AI Resources & Business Automation Guides",
+    "resources_description": "Free guides, masterclasses, and frameworks to deploy AI digital agents and process automation across your business infrastructure.",
+    "resources_keywords": "AI resources, automation guide, masterclass content engine, AI agents pdf, SKIRION",
+    "contact_title": "Direct Contact | Digital Agency & Automation Services SKIRION",
+    "contact_description": "Book your diagnostic session or contact our engineers via WhatsApp or email to deploy AI digital agents and automation workflows.",
+    "contact_keywords": "contact SKIRION, digital agency, AI agents, automation services, AI consulting, whatsapp phone skirion"
+  },
   "launch": {
     "banner_title": "SKIRION Launch",
     "banner_text": "We are selecting the companies to implement our systems. Each project includes personalized activation and monitoring, which is why implementations will be rolled out progressively.",
@@ -58,225 +81,70 @@
     "diagnostic": "DIAGNOSIS"
   },
   "agents_page": {
-    "nav": "AI Agents",
+    "nav": "Sectors",
+    "badge": "SECTOR SPECIALIZATION",
     "hero": {
-      "title": "RECLAIM THE MARGIN YOUR CURRENT PROCESSES ARE 'STEALING' FROM YOUR BUSINESS",
-      "subtitle": "You need a system. We respond, filter, and sell for you 24/7 while you regain control and freedom.",
-      "cta": "Stop the profit loss now"
+      "title": "AI & ENGINEERING SOLUTIONS DESIGNED FOR YOUR INDUSTRY",
+      "subtitle": "We don't believe in generic one-size-fits-all fixes. We adapt our technological ecosystem —24/7 autonomous agents, 3D digital twins, and process automation— to solve the exact bottlenecks of your business model.",
+      "cta": "Explore Sectors"
     },
-    "problem": {
-      "title": "Every unanswered inquiry is an opportunity escaping.",
-      "text": "Your customer's brain decides in 5 seconds.\n\nEvery second of delay reduces their desire to buy; they seek an immediate response.\n\nIt's a matter of systems optimization.\nIt's a proven system.\n\nAnd every day of automation is a day you gain profit margin.",
-      "card_text": "Silence is the most lethal poison for your company's revenue.",
-      "cta": "Stop the loss now",
-      "reflection": "SYSTEMIZE OR REMIND YOUR LOST CUSTOMERS",
-      "stats": {
-        "decision": {
-          "value": "5 SEC",
-          "label": "DECISION TIME"
-        },
-        "response": {
-          "value": "24/7",
-          "label": "TOTAL RESPONSE"
-        },
-        "margin": {
-          "value": "0",
-          "label": "Margin for attention loss"
-        }
-      }
-    },
-    "definition": {
-      "title": "A digital agent is much more than a friendly chat.\nIt's a work system.",
-      "text": "A digital agent is a tool that:\n• Responds to common questions\n• Qualifies potential customers\n• Schedules visits or calls\n• Sends information automatically\n• Follows up automatically\n• Recovers contacts who dropped out halfway\n\nAll this while you focus on what's important.\n\n24 hours a day."
-    },
-    "types": {
-      "title": "Types of agents we implement",
-      "ideal_for_label": "Ideal for:",
-      "how_it_works_label": "How it works:",
-      "live_demo": "Live Demo",
+    "sectors_section": {
+      "title": "The 3 Sectors Where We Deliver Maximum Impact",
+      "subtitle": "Discover our vertical solutions with dedicated architecture and specialized subpages.",
       "items": [
         {
-          "id": "text",
-          "title": "Text Agent",
-          "ideal_for": "Web, WhatsApp, Forms, Social media",
-          "how_it_works": "The customer asks. The agent responds clearly. If it detects real interest, it qualifies. If it fits, it schedules directly.",
-          "result": "Less manual work and more speed."
+          "id": "hotels",
+          "tag": "Hospitality & Lodging",
+          "title": "Hotels, Resorts & Campsites",
+          "path": "/sectors/hotels",
+          "pain": "Heavy dependency on OTA booking commissions and front desk overwhelmed answering the same repetitive questions about amenities, schedules, and room availability.",
+          "solution": "3D Matterport digital twins showcasing the true value of your property paired with 24/7 WhatsApp & Web direct booking agents that close sales without commissions.",
+          "metrics": "+25% direct bookings and 24/7 multilingual guest support",
+          "cta": "View Hotels & Campsites solution"
         },
         {
-          "id": "voice",
-          "title": "Voice Agent",
-          "ideal_for": "Inbound calls, Appointment confirmation, Reminders, Follow-up",
-          "how_it_works": "Responds to basic questions, schedules visits, confirms appointments, and collects data before a salesperson calls.",
-          "result": "Total attention for every single call."
+          "id": "real_estate",
+          "tag": "Real Estate & Rural Properties",
+          "title": "Real Estate Agencies & Rural Houses",
+          "path": "/sectors/real-estate",
+          "pain": "Wasted hours conducting physical property viewings for unqualified window-shoppers and missed inquiries outside office hours.",
+          "solution": "Immersive 3D virtual tours that pre-screen prospective buyers before physical visits and AI agents qualifying budget and timeline in real time.",
+          "metrics": "70% saved agent time and 100% qualified buyer visits",
+          "cta": "View Real Estate solution"
         },
         {
-          "id": "followup",
-          "title": "Follow-up Agent",
-          "ideal_for": "Quotes, Contact reactivation, Personalized messages",
-          "how_it_works": "Reminds about sent quotes, reactivates contacts, sends personalized messages, and detects latent interest.",
-          "result": "More closings without more traffic."
-        },
-        {
-          "id": "avatar",
-          "title": "AVATAR",
-          "ideal_for": "Explaining services, Showing products, Presenting information, Demonstrations",
-          "how_it_works": "A visible, coherent, and constant face that brings trust and consistency.",
-          "result": "Consistency and trust."
+          "id": "clinics",
+          "tag": "Healthcare & Wellness",
+          "title": "Private Clinics & Healthcare",
+          "path": "/sectors/clinics",
+          "pain": "Missed patient calls during peak hours, pre-treatment hesitation, and costly appointment no-shows hurting clinic revenue.",
+          "solution": "Multichannel 24/7 clinic agent (Voice & WhatsApp) handling triage, answering medical FAQs, syncing schedules, and triggering automated smart reminders.",
+          "metrics": "-80% no-shows and instant 24/7 patient support",
+          "cta": "View Clinics solution"
         }
       ]
     },
-    "sectors": {
-      "badge": "🎯 IMPACT SECTORS",
-      "title": "Who we help",
-      "items": [
-        {
-          "title": "Aesthetic Clinics",
-          "points": [
-            "24/7 appointment booking",
-            "Response to treatment doubts",
-            "Post-treatment follow-up",
-            "Personalized promotions"
-          ],
-          "result": "More conversions from inquiries to appointments."
-        },
-        {
-          "title": "Dentists",
-          "points": [
-            "Appointment reminders",
-            "Automatic confirmation",
-            "Waiting list management",
-            "Pricing information"
-          ],
-          "result": "Drastic reduction in missed appointments."
-        },
-        {
-          "title": "Real Estate",
-          "points": [
-            "Lead qualification",
-            "Visit scheduling",
-            "Technical sheet delivery",
-            "Owner acquisition"
-          ],
-          "result": "More productive visits."
-        },
-        {
-          "title": "Education & Training",
-          "points": [
-            "Course information",
-            "Automatic enrollments",
-            "FAQ doubt resolution",
-            "Interested party follow-up"
-          ],
-          "result": "Increase in enrollments."
-        },
-        {
-          "title": "Gyms",
-          "points": [
-            "Class booking",
-            "Fee management",
-            "Churn recovery",
-            "New member attention"
-          ],
-          "result": "Better member retention."
-        },
-        {
-          "title": "Health Clinics",
-          "points": [
-            "Patient triage",
-            "Medical agenda management",
-            "Result delivery",
-            "Medication reminders"
-          ],
-          "result": "Total operational efficiency."
-        },
-        {
-          "title": "Renovations",
-          "points": [
-            "Requirement gathering",
-            "Preliminary quotes",
-            "Project follow-up",
-            "Supplier management"
-          ],
-          "result": "More closed quotes."
-        },
-        {
-          "title": "Insurance",
-          "points": [
-            "Policy quoting",
-            "Claim management",
-            "Automatic renewals",
-            "Customer service"
-          ],
-          "result": "24/7 attention without fixed costs."
-        },
-        {
-          "title": "Automotive",
-          "points": [
-            "Workshop appointment",
-            "Vehicle stock",
-            "Car valuation",
-            "Service follow-up"
-          ],
-          "result": "Workshop always full and organized."
-        },
-        {
-          "title": "E-commerce",
-          "points": [
-            "Purchase support",
-            "Order status",
-            "Return management",
-            "Intelligent cross-selling"
-          ],
-          "result": "Sales on autopilot."
-        }
-      ]
+    "other_sectors": {
+      "title": "Does your business belong to another industry?",
+      "desc": "Our automation core, digital agents, and high-conversion web engineering seamlessly adapt to law firms, dealerships, e-commerce, academies, and B2B services.",
+      "cta": "Request tailored assessment"
     },
-    "process": {
-      "title": "We install a system.",
-      "step_label": "Step",
-      "steps": [
-        {
-          "title": "Diagnosis",
-          "desc": "We analyze where opportunities are lost."
-        },
-        {
-          "title": "Design",
-          "desc": "We define exactly what the agent should do."
-        },
-        {
-          "title": "Implementation",
-          "desc": "We activate it on the web, phone, or internal system."
-        },
-        {
-          "title": "Adjustment",
-          "desc": "We measure results and adjust messages."
-        }
-      ],
-      "footer": "All this in 30 days."
-    },
-    "real_results": {
-      "title": "Real Results",
-      "intro": "After implementing digital agents, companies usually see:",
-      "stats": {
-        "response_time": "Response time",
-        "conversion": "Conversion",
-        "availability": "Availability",
-        "human_errors": "Total precision"
-      },
-      "items": [
-        "Response in less than 1 minute",
-        "More appointments scheduled",
-        "More follow-up",
-        "Time optimization",
-        "More control of the commercial process"
-      ],
-      "footer": "We put things in order to increase profits."
+    "connectors": {
+      "services_title": "Want to explore all our capabilities?",
+      "services_desc": "Discover autonomous digital agents, process automation, GEO web design, and 3D Matterport productions.",
+      "services_cta": "View What We Do",
+      "method_title": "How does the deployment process work?",
+      "method_desc": "Learn about our structured 30-day activation method.",
+      "method_cta": "View Plans & Method",
+      "audit_title": "Evaluate your business for free",
+      "audit_desc": "Identify your conversion bottlenecks with our free diagnostic checklist.",
+      "audit_cta": "Take Free Diagnostic"
     },
     "final_cta": {
-      "title": "If you want to know if your business needs a digital agent, let's start here:",
-      "button1": "Take free diagnosis (2 minutes)",
-      "direct_title": "Or if you prefer to go direct:",
-      "button2": "Reserve your spot"
+      "title": "READY TO SCALE EFFICIENCY IN YOUR SECTOR?",
+      "button1": "Request Diagnostic",
+      "direct_title": "OR TALK DIRECTLY TO OUR TEAM",
+      "button2": "Contact by Email"
     }
   },
   "hero": {
@@ -295,9 +163,9 @@
   },
   "home_v2": {
     "hero": {
-      "badge": "The AI era is here",
-      "title": "We design the structure your company needs to respond faster, close more sales, and waste less time.",
-      "subtitle": "We apply Artificial Intelligence to your business processes to transform manual tasks into measurable net profit.",
+      "badge": "AI Digital Agency & Automation",
+      "title": "Digital Agency for 24/7 AI Digital Agents & Business Automation Services",
+      "subtitle": "We engineer the technological structure your company needs: 24/7 autonomous voice and text AI agents, business process automation services, and high-conversion websites to respond instantly, close more deals, and scale net profit.",
       "cta1": "See what we do",
       "cta2": "Talk to an expert"
     },
@@ -758,10 +626,47 @@
   },
   "services": {
     "title": "What we do",
-    "subtitle": "We activate digital systems to save money, gain time, and generate more revenue.",
+    "subtitle": "Digital agency services specialized in 24/7 digital agents, process automation, and high-conversion web infrastructure.",
     "items": {
+      "agents": {
+        "title": "Autonomous Digital Agents (Voice & Text 24/7)",
+        "desc": "We deploy artificial intelligence agents that handle your customers across WhatsApp, phone, and web around the clock. They filter and qualify leads in real time, manage appointments and calendars, and close sales without waiting times or lost opportunities.",
+        "features": [
+          "24/7 multichannel support (WhatsApp, Web, and Phone Voice)",
+          "Laser qualification & filtering of potential leads",
+          "Real-time calendar booking & synchronization",
+          "Precise answers trained on your company knowledge base",
+          "Full scalability without increasing headcount"
+        ],
+        "cta": "Explore Digital Agents"
+      },
+      "automation": {
+        "title": "Process & Systems Automation",
+        "desc": "We connect and synchronize your CRM, ERP, databases, and operational platforms to eliminate repetitive manual tasks. We build reliable data architectures where information flows across departments automatically, driving costs and human errors down to zero.",
+        "features": [
+          "Two-way synchronization for CRM, ERP, and databases",
+          "Automated operational workflows & intelligent document handling",
+          "Real-time automated billing, collections, and internal alerts",
+          "80% reduction in repetitive administrative workload",
+          "Automated business intelligence & efficiency dashboards"
+        ],
+        "cta": "Automate my business"
+      },
+      "web_geo_audit": {
+        "title": "High-Conversion Web Design, GEO & Efficiency Audit",
+        "desc": "We deliver the complete unified package to build your digital infrastructure: high-converting fast web design, generative search engine optimization (GEO: ChatGPT, Claude, Perplexity, and Gemini), and an in-depth efficiency audit to eliminate money and time leaks.",
+        "features": [
+          "High-speed, high-conversion custom web design & development",
+          "GEO semantic optimization (llms.txt standard & Schema markup)",
+          "Top authority positioning recommended by generative AIs",
+          "Efficiency audit & conversion bottleneck elimination",
+          "Vertical content architecture and intelligent FAQs",
+          "Continuous AI mention & visibility tracking"
+        ],
+        "cta": "Request web & audit"
+      },
       "productions3d": {
-        "title": "3D Productions",
+        "title": "3D Productions & Digital Twins",
         "desc": "We digitalize your products and spaces with cutting-edge 3D technology. We create digital showrooms, virtual tours (Matterport), and interactive digital twins so your customers can explore and purchase 24/7 in a 100% immersive way.",
         "features": [
           "High-precision Matterport virtual tours",
@@ -771,67 +676,16 @@
         ],
         "cta": "I want to digitalize my space in 3D"
       },
-      "web": {
-        "title": "Web Design & AI Visibility",
-        "desc": "Your website should generate customers every day. At SKIRION we create websites designed to capture, filter and convert customers. We make AI understand your business and recommend it.",
-        "features": [
-          "GEO / AI Visibility Audit",
-          "Rewriting pages so that AIs understand them",
-          "Question and answer structure",
-          "Schema structured data",
-          "Pages per vertical",
-          "Authority sheets",
-          "Smart FAQs",
-          "Comparisons and use cases",
-          "Llms.txt",
-          "Monitoring of AI mentions"
-        ],
-        "cta": "I want to see my website"
-      },
-      "geo": {
-        "title": "GEO / AI Visibility",
-        "desc": "We optimize your semantics, Schema structured data, and Markdown references (llms.txt) so that generative AIs like ChatGPT, Claude, or Perplexity recommend you as an authority.",
-        "features": [
-          "GEO Audit and AI mention analysis",
-          "Semantic optimization for generative search engines",
-          "Implementation of llms.txt and llms-full.txt standards",
-          "Advanced Schema.org data structuring",
-          "Precision FAQs and comparisons optimized for LLMs"
-        ],
-        "cta": "Optimize my business for AI"
-      },
-      "audit": {
-        "title": "Efficiency Audit",
-        "desc": "We detect money and time leaks in your current processes to apply immediate solutions.",
-        "features": [
-          "Process mapping",
-          "Bottleneck detection",
-          "Automation ROI calculation",
-          "Step-by-step action plan"
-        ],
-        "cta": "Activate my plan"
-      },
-      "automation": {
-        "title": "Autonomous Systems",
-        "desc": "We build the infrastructure that works for you, automating manual tasks and ensuring total precision.",
-        "features": [
-          "system integration",
-          "24/7 Customer support",
-          "Intelligent document management",
-          "Sales workflows"
-        ],
-        "cta": "Activate my plan"
-      },
       "content": {
-        "title": "Content creation",
-        "desc": "We scale your digital presence with massive high-impact content production.",
+        "title": "AI Content Creation Engine",
+        "desc": "We scale your digital presence with mass production systems for high-impact audiovisual content across social media and digital platforms.",
         "features": [
-          "AI Scripting",
-          "Accelerated editing",
-          "Multichannel distribution",
-          "Performance analysis"
+          "Strategic AI Scripting",
+          "Accelerated multi-format editing",
+          "Scheduled multichannel distribution",
+          "Audience conversion & performance analytics"
         ],
-        "cta": "Activate my plan"
+        "cta": "Activate content engine"
       }
     },
     "cta": "Activate my plan",
@@ -1325,7 +1179,7 @@
     "intro_title": "Let's start the change",
     "intro_text": "If you are looking to optimize costs, scale your content production, or simply understand how AI can help you, we are here.",
     "calendar_title": "Reserve your spot",
-    "calendar_subtitle": "Leave us your contact info and we'll write to you as soon as possible with a proposed date and time",
+    "calendar_subtitle": "Schedule directly date & time in Google Calendar",
     "whatsapp_title": "Direct WhatsApp",
     "whatsapp_subtitle": "Quick response for specific questions",
     "whatsapp_message": "Hello, I am interested in improving my company with SKIRION.",
